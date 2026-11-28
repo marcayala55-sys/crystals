@@ -176,14 +176,11 @@ _CameToItsSensesText::
 
 SECTION "_OakTimeWokeUpText", ROMX
 _OakTimeWokeUpText::
-	text "………………………………"
-	line "………………………………"
+	text "The clock isn't"
+	line "set yet."
 
-	para "Zzz… Hm? Wha…?"
-	line "You woke me up!"
-
-	para "Will you check the"
-	line "clock for me?"
+	para "Mind checking the"
+	line "time for me?"
 	prompt
 
 SECTION "_OakTimeWhatTimeIsItText", ROMX
@@ -209,28 +206,26 @@ _OakTimeQuestionMarkText::
 SECTION "_OakTimeOversleptText", ROMX
 _OakTimeOversleptText::
 	text "!"
-	line "I overslept!"
+	line "A fine morning!"
 	done
 
 SECTION "_OakTimeYikesText", ROMX
 _OakTimeYikesText::
 	text "!"
-	line "Yikes! I over-"
-	cont "slept!"
+	line "A bright day!"
 	done
 
 SECTION "ProfElmNappedText", ROMX
 ProfElmNappedText::
+	; Evening clock line. Warden-neutral; the label is historical.
 	text "!"
-	line "I napped for"
-	cont "too long!"
+	line "The day flew by!"
 	done
 
 SECTION "_OakTimeSoDarkText", ROMX
 _OakTimeSoDarkText::
 	text "!"
-	line "No wonder it's so"
-	cont "dark!"
+	line "It's already dark!"
 	done
 
 SECTION "_OakTimeWhatDayIsItText", ROMX
@@ -3143,84 +3138,70 @@ _InitialOptionsText::
 
 SECTION "_ElmText1", ROMX
 _ElmText1::
-	text "Hello! Sorry to"
-	line "keep you waiting!"
+	text "Hello there! Glad"
+	line "to meet you!"
 
 if !DEF(DEBUG)
 	para "Welcome to the"
 	line "world of #mon!"
 
-	para "My name is Elm."
+	para "I'm the WARDEN of"
+	line "the JOHTO SAFARI"
+	cont "ZONE, just west"
+	cont "of CIANWOOD."
 
 	para "People call me the"
-	line "#mon Prof."
+	line "SAFARI WARDEN."
 endc
 	prompt
 
 SECTION "_ElmText2", ROMX
 _ElmText2::
-	text "This world is in-"
-	line "habited by crea-"
-	cont "tures that we call"
-	cont "#mon.@"
+	text "This world is"
+	line "filled with #mon,"
+	cont "wild and free.@"
 	text_end
 
 SECTION "_ElmText4", ROMX
 _ElmText4::
-	text "People and #mon"
-	line "live together by"
+	text "Some live beside"
+	line "people as friends."
+	cont "Others only show"
+	cont "up in the wild."
 
-	para "supporting each"
-	line "other."
-
-	para "Some people play"
-	line "with #mon, some"
-	cont "battle with them."
+	para "Out in the ZONE, I"
+	line "help folks meet"
+	cont "their first"
+	cont "partner."
 	prompt
 
 SECTION "_ElmText5", ROMX
 _ElmText5::
-	text "But we don't know"
-	line "everything about"
-	cont "#mon yet."
-
-	para "There are still"
-	line "many mysteries to"
-	cont "solve."
-
-	para "That's why I study"
-	line "#mon every day."
+	text "Now, tell me a bit"
+	line "about yourself."
 	prompt
 
 SECTION "_ElmText6", ROMX
 _ElmText6::
+	; Name prompt between the photo pick and NamePlayer.
 	text "Please tell me"
 	line "your name."
 	prompt
 
 SECTION "_ElmText7", ROMX
 _ElmText7::
-	text "<PLAYER>, are you"
-	line "ready?"
+	text "<PLAYER>, is it?"
+	line "I'll take you to"
+	cont "the ZONE for your"
+	cont "first #mon."
 
 if !DEF(DEBUG)
 	para "Your very own"
 	line "#mon story is"
-	cont "about to unfold."
-
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
-
-	para "A world of dreams"
-	line "and adventures"
-
-	para "with #mon"
-	line "awaits! Let's go!"
+	cont "about to unfold!"
 endc
 
-	para "I'll be seeing you"
-	line "later!"
+	para "Hooah!"
 	done
 
 SECTION "_WarnVBAText", ROMX

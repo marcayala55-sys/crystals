@@ -157,4 +157,5 @@ TrainerPicPointers::
 	dba CuboneArmorPic
 	dba MeteoritePic
 	dba SilhouettePic
+	dba WardenPic ; TODO: art bot — gfx/trainers/warden.png
 	assert_table_length NUM_TRAINER_CLASS_PICS

@@ -1152,6 +1152,10 @@ DEF NUM_TRAINER_CLASSES EQU __trainer_class__ - 1
 
 	trainerclass SILHOUETTE
 
+	; Pic-only slot (not a battle class). TODO: art bot — replace
+	; gfx/trainers/warden.png (56x56). Intro_PrepTrainerPic indexes this.
+	trainerclass WARDEN
+
 DEF NUM_TRAINER_CLASS_PICS EQU __trainer_class__ - 1
 
 DEF __trainer_pal__ = 0
