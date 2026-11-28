@@ -778,6 +778,14 @@ SECTION "CianwoodPharmacy_BlockData", ROMX
 CianwoodPharmacy_BlockData:
 	INCBIN "maps/CianwoodPharmacy.ablk.lzp"
 
+SECTION "CianwoodPlayersHouse1F_BlockData", ROMX
+CianwoodPlayersHouse1F_BlockData:
+	INCBIN "maps/CianwoodPlayersHouse1F.ablk.lzp"
+
+SECTION "CianwoodPlayersHouse2F_BlockData", ROMX
+CianwoodPlayersHouse2F_BlockData:
+	INCBIN "maps/CianwoodPlayersHouse2F.ablk.lzp"
+
 SECTION "YellowForest_BlockData", ROMX
 YellowForest_BlockData:
 	INCBIN "maps/YellowForest.ablk.lzp"

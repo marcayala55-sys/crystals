@@ -1259,7 +1259,7 @@ wRuinsOfAlphOutsideSceneID:: db
 wRuinsOfAlphResearchCenterSceneID:: db
 wSeagallopFerryGatesSceneID:: db
 wCableCarGatesSceneID:: db
-	ds 1 ; unused
+wCianwoodPlayersHouse1FSceneID:: db
 wShamoutiHotelRestaurantSceneID:: db
 wSproutTower3FSceneID:: db
 wTeamRocketBaseB2FSceneID:: db
