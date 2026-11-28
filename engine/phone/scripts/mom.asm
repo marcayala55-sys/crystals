@@ -7,6 +7,8 @@ MomPhoneScript:
 	iftruefwd MomPhoneNoGymQuestScript
 	checkevent EVENT_GOT_A_POKEMON_FROM_ELM
 	iftruefwd MomPhoneNoPokedexScript
+	checkevent EVENT_GOT_SAFARI_STARTER
+	iftruefwd .bcec5
 	sjumpfwd MomPhoneNoPokemonScript
 
 .bcec5

@@ -10,7 +10,7 @@ CianwoodCity_MapScriptHeader:
 	warp_event 17, 41, MANIAS_HOUSE, 1
 	warp_event  8, 43, CIANWOOD_GYM, 1
 	warp_event 23, 43, CIANWOOD_POKECENTER_1F, 1
-	warp_event 15, 47, CIANWOOD_PHARMACY, 1
+	warp_event 15, 47, CIANWOOD_PLAYERS_HOUSE_1F, 1
 	warp_event  9, 31, CIANWOOD_CITY_PHOTO_STUDIO, 1
 	warp_event 15, 37, CIANWOOD_LUGIA_SPEECH_HOUSE, 1
 	warp_event  5, 17, MOVE_MANIACS_HOUSE, 1
@@ -18,11 +18,17 @@ CianwoodCity_MapScriptHeader:
 
 	def_coord_events
 	coord_event 11, 16, SCENE_CIANWOODCITY_SUICUNE_AND_EUSINE, CianwoodCitySuicuneAndEusine
+	coord_event 15, 48, SCENE_ALWAYS, CianwoodCityWardenEscort
+	; East edge onto Route 41. Stepping here is the last tile before the
+	; map connection; without a partner, step back west.
+for y, 1, 46
+	coord_event 29, y, SCENE_ALWAYS, CianwoodCityNoMonExit
+endr
 
 	def_bg_events
 	bg_event 20, 34, BGEVENT_JUMPTEXT, CianwoodCitySignText
 	bg_event  9, 43, BGEVENT_JUMPTEXT, CianwoodGymSignText
-	bg_event 18, 47, BGEVENT_JUMPTEXT, CianwoodPharmacySignText
+	bg_event 18, 47, BGEVENT_JUMPTEXT, CianwoodPlayersHouseSignText
 	bg_event 12, 31, BGEVENT_JUMPTEXT, CianwoodPhotoStudioSignText
 	bg_event  6, 26, BGEVENT_JUMPTEXT, CianwoodCliffEdgeGateSignText
 	bg_event  7, 21, BGEVENT_JUMPTEXT, CianwoodMoveManiacSignText
@@ -46,10 +52,14 @@ CianwoodCity_MapScriptHeader:
 	object_event  4, 26, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCityRocketText, EVENT_BEAT_CHUCK
 	object_event  9, 25, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCitySailorText, -1
 	object_event 22, 32, SPRITE_FISHER, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodCityFisherText, -1
+	; TODO: art bot — SPRITE_GENTLEMAN is a 16x16 placeholder for the Warden.
+	object_event 12, 49, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CianwoodCityWarden, EVENT_CIANWOOD_CITY_WARDEN
 
 	object_const_def
 	const CIANWOODCITY_EUSINE
 	const CIANWOODCITY_SUICUNE
+	const_skip 13
+	const CIANWOODCITY_WARDEN
 
 CianwoodCityFlyPointAndSuicune:
 	setflag ENGINE_FLYPOINT_CIANWOOD
@@ -106,10 +116,115 @@ CianwoodCitySuicuneAndEusine:
 	end
 
 CianwoodCityChucksWife:
+	checkevent EVENT_GOT_SECRETPOTION_FROM_PHARMACY
+	iftruefwd .CheckGym
+	checkevent EVENT_JASMINE_EXPLAINED_AMPHYS_SICKNESS
+	iffalsefwd .CheckGym
+	faceplayer
+	opentext
+	writetext ChucksWifeGiveSecretpotionText
+	promptbutton
+	verbosegivekeyitem SECRETPOTION
+	setevent EVENT_GOT_SECRETPOTION_FROM_PHARMACY
+	writetext ChucksWifeDescribeSecretpotionText
+	waitbutton
+	closetext
+	end
+
+.CheckGym:
 	checkevent EVENT_BEAT_CHUCK
 	iftrue_jumptextfaceplayer ChucksWifeChubbyText
-	jumpthistextfaceplayer
+	jumptextfaceplayer CianwoodCityChucksWifeSeaText
 
+CianwoodCityWardenEscort:
+	checkevent EVENT_WARDEN_ESCORT_DONE
+	iftrue DoNothingScript
+	turnobject PLAYER, LEFT
+	appear CIANWOODCITY_WARDEN
+	applymovement CIANWOODCITY_WARDEN, CianwoodWardenApproachMovement
+	turnobject CIANWOODCITY_WARDEN, RIGHT
+	showtext CianwoodWardenEscortText
+	follow CIANWOODCITY_WARDEN, PLAYER
+	applymovement CIANWOODCITY_WARDEN, CianwoodWardenToGateMovement
+	stopfollow
+	setevent EVENT_WARDEN_ESCORT_DONE
+	disappear CIANWOODCITY_WARDEN
+	; TODO: The Johto Safari Zone map does not exist yet.
+	; Send the player into Cliff Edge Gate until that map is added.
+	warpfacing UP, CLIFF_EDGE_GATE, 17, 18
+	end
+
+CianwoodWardenApproachMovement:
+	step_up
+	step_right
+	step_right
+	step_end
+
+CianwoodWardenToGateMovement:
+	step_left
+rept 20
+	step_up
+endr
+rept 4
+	step_left
+endr
+	step_up
+rept 5
+	step_left
+endr
+	step_end
+
+CianwoodCityNoMonExit:
+	checkevent EVENT_GOT_SAFARI_STARTER
+	iftrue DoNothingScript
+	showtext CianwoodCityNoMonText
+	applymovement PLAYER, CianwoodCityStepWest
+	end
+
+CianwoodCityStepWest:
+	step_left
+	step_end
+
+CianwoodCityWarden:
+	jumptextfaceplayer CianwoodWardenWaitingText
+
+CianwoodWardenEscortText:
+	text "There you are!"
+	line "Follow me to the"
+	cont "SAFARI ZONE."
+	done
+
+CianwoodWardenWaitingText:
+	text "The SAFARI ZONE"
+	line "is just north of"
+	cont "here. Follow me!"
+	done
+
+CianwoodCityNoMonText:
+	text "You don't have a"
+	line "#mon yet!"
+	done
+
+ChucksWifeGiveSecretpotionText:
+	text "Your #mon look"
+	line "just fine."
+
+	para "The Lighthouse"
+	line "#mon is sick?"
+
+	para "This ought to"
+	line "help. Take it."
+	done
+
+ChucksWifeDescribeSecretpotionText:
+	text "That SecretPotion"
+	line "is quite strong."
+
+	para "I only share it"
+	line "in an emergency."
+	done
+
+CianwoodCityChucksWifeSeaText:
 	text "You crossed the"
 	line "sea to get here?"
 
@@ -221,14 +336,11 @@ CianwoodCitySailorText:
 	done
 
 CianwoodCityFisherText:
-	text "Cianwood Pharmacy"
-	line "has been in busi-"
-	cont "ness for over"
-	cont "500 years."
+	text "The house by the"
+	line "water is home to"
 
-	para "That's got to be"
-	line "some kind of"
-	cont "record, right?"
+	para "a young trainer"
+	line "from this town."
 	done
 
 EusineSuicuneText:
@@ -318,15 +430,8 @@ CianwoodGymSignText:
 	line "Do the Talking"
 	done
 
-CianwoodPharmacySignText:
-	text "500 Years of"
-	line "Tradition"
-
-	para "Cianwood City"
-	line "Pharmacy"
-
-	para "We Await Your"
-	line "Medicinal Queries"
+CianwoodPlayersHouseSignText:
+	text "<PLAYER>'s House"
 	done
 
 CianwoodPhotoStudioSignText:

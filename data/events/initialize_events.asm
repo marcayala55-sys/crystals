@@ -114,6 +114,7 @@ InitialEvents:
 	dw EVENT_PLAYERS_HOUSE_MOM_2
 	dw EVENT_WISE_TRIOS_ROOM_WISE_TRIO_2
 	dw EVENT_CIANWOOD_CITY_EUSINE
+	dw EVENT_CIANWOOD_CITY_WARDEN
 	dw EVENT_TIN_TOWER_1F_EUSINE
 	dw EVENT_TIN_TOWER_1F_WISE_TRIO_1
 	dw EVENT_TIN_TOWER_1F_WISE_TRIO_2
@@ -194,6 +195,7 @@ DEF varspriteaddr EQUS "wVariableSprites - SPRITE_VARS +"
 	dwb varspriteaddr SPRITE_COPYCAT, SPRITE_LASS
 	dwb varspriteaddr SPRITE_JANINE_IMPERSONATOR, SPRITE_CUTE_GIRL
 	dwb wGoldenrodCitySceneID, $1
+	dwb wPlayersHouse1FSceneID, SCENE_PLAYERSHOUSE1F_NOOP
 	dwb wBattleTowerOutsideSceneID, $1
 	dwb wBellchimeTrailSceneID, $1
 	dw -1

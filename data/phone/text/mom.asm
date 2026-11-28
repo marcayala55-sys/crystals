@@ -124,8 +124,10 @@ MomPhoneNoPokemonText:
 	text "Hello?"
 
 	para "Oh, hi, <PLAYER>!"
-	line "Wasn't Prof.Elm"
-	cont "waiting for you?"
+	line "The Warden is"
+
+	para "waiting to take"
+	line "you to the Zone!"
 	done
 
 MomPhoneNoPokedexText:

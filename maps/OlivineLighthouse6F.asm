@@ -165,10 +165,10 @@ JasmineCianwoodPharmacyText:
 	cont "gasping for air…"
 
 	para "…I understand"
-	line "that there is a"
+	line "Chuck's wife in"
 
-	para "wonderful Pharmacy"
-	line "in Cianwood…"
+	para "Cianwood has a"
+	line "special medicine…"
 
 	para "But that's across"
 	line "the sea…"

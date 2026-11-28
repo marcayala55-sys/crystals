@@ -2472,5 +2472,12 @@
 	const EVENT_BEAT_BURGLAR_PIERCE
 	const EVENT_BEAT_COUPLE_ERIK_AND_SARA
 
+	; Cianwood opening. EVENT_GOT_SAFARI_STARTER stays unset until the
+	; Safari Zone hands out a partner. EVENT_CIANWOOD_CITY_WARDEN hides
+	; the overworld Warden (set = hidden).
+	const EVENT_GOT_SAFARI_STARTER
+	const EVENT_WARDEN_ESCORT_DONE
+	const EVENT_CIANWOOD_CITY_WARDEN
+
 	const_next $8ff
 DEF NUM_EVENTS EQU const_value ; 2303
