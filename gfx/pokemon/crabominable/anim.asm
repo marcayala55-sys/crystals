@@ -1,3 +1,2 @@
-; placeholder sprite
-	frame 0, 16
+	frame 0, 07
 	endanim
