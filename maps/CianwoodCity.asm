@@ -143,10 +143,18 @@ CianwoodCityWardenEscort:
 	appear CIANWOODCITY_WARDEN
 	applymovement CIANWOODCITY_WARDEN, CianwoodWardenApproachMovement
 	turnobject CIANWOODCITY_WARDEN, RIGHT
-	showtext CianwoodWardenEscortText
+	showtext CianwoodWardenEscortText1
+	showtext CianwoodWardenEscortText2
+	showtext CianwoodWardenEscortText3
+	showtext CianwoodWardenEscortText4
+	showtext CianwoodWardenEscortText5
+	showtext CianwoodWardenEscortText6
+	showtext CianwoodWardenEscortText7
+	showtext CianwoodWardenEscortText8
 	follow CIANWOODCITY_WARDEN, PLAYER
 	applymovement CIANWOODCITY_WARDEN, CianwoodWardenToGateMovement
 	stopfollow
+	showtext CianwoodWardenArriveText
 	setevent EVENT_WARDEN_ESCORT_DONE
 	disappear CIANWOODCITY_WARDEN
 	; TODO: The Johto Safari Zone map does not exist yet.
@@ -188,10 +196,53 @@ CianwoodCityStepWest:
 CianwoodCityWarden:
 	jumptextfaceplayer CianwoodWardenWaitingText
 
-CianwoodWardenEscortText:
-	text "There you are!"
-	line "Follow me to the"
-	cont "SAFARI ZONE."
+CianwoodWardenEscortText1:
+	text "Ah, <PLAYER>!"
+	line "There you are."
+	done
+
+CianwoodWardenEscortText2:
+	text "Welcome to"
+	line "CIANWOOD CITY!"
+	done
+
+CianwoodWardenEscortText3:
+	text "Sea air, cliffs,"
+	line "and strong folks."
+	done
+
+CianwoodWardenEscortText4:
+	text "We met before,"
+	line "but properly now:"
+	done
+
+CianwoodWardenEscortText5:
+	text "I'm the WARDEN of"
+	line "the JOHTO SAFARI"
+	cont "ZONE."
+	done
+
+CianwoodWardenEscortText6:
+	text "Every new trainer"
+	line "here starts with"
+	done
+
+CianwoodWardenEscortText7:
+	text "me. Today you get"
+	line "your first"
+	cont "#mon!"
+	done
+
+CianwoodWardenEscortText8:
+	text "The ZONE is past"
+	line "the cave up the"
+	cont "coast. Follow me!"
+	done
+
+CianwoodWardenArriveText:
+	text "Here we are!"
+	line "Stay close inside."
+	cont "Hooah!"
 	done
 
 CianwoodWardenWaitingText:

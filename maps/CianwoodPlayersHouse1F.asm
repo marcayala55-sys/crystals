@@ -76,20 +76,7 @@ CianwoodMomEventScript:
 	clearevent EVENT_PLAYERS_HOUSE_MOM_2
 	writetext CianwoodMomPokegearText
 	promptbutton
-	special Special_SetDayOfWeek
-.InitialSetDSTFlag:
-	writetext CianwoodMomDSTText
-	yesorno
-	iffalsefwd .NotDST
-	special Special_InitialSetDSTFlag
-	yesorno
-	iffalse .InitialSetDSTFlag
-	sjumpfwd .InitializedDSTFlag
-.NotDST:
-	special Special_InitialClearDSTFlag
-	yesorno
-	iffalse .InitialSetDSTFlag
-.InitializedDSTFlag:
+	callasm CianwoodMomSetDefaultDay
 	writetext CianwoodMomRunningShoesText
 	yesorno
 	iftruefwd .NoInstructions
@@ -171,32 +158,25 @@ CianwoodMomPokegearText:
 	para "It's essential if"
 	line "you want to be a"
 	cont "good trainer."
-
-	para "Oh, the day of the"
-	line "week isn't set."
-
-	para "You mustn't forget"
-	line "that!"
-	done
-
-CianwoodMomDSTText:
-	text "Is it Daylight"
-	line "Saving Time now?"
 	done
 
 CianwoodMomRunningShoesText:
-	text "Come home to"
-	line "adjust your clock"
-
-	para "for Daylight"
-	line "Saving Time."
-
-	para "By the way, do"
+	text "By the way, do"
 	line "you know how to"
 
 	para "use your new"
 	line "Running Shoes?"
 	done
+
+; Sunday, DST off. The opening clock already stored the time;
+; this locks the weekday without asking.
+CianwoodMomSetDefaultDay:
+	xor a ; SUNDAY
+	ld [wStringBuffer2], a
+	call SetDayOfWeek
+	xor a
+	ld [wDST], a
+	ret
 
 CianwoodMomInstructionsText:
 	text "I'll read the"

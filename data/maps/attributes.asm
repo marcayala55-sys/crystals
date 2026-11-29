@@ -865,7 +865,9 @@ ENDM
 	map_attributes BattleTowerHallway, BATTLE_TOWER_HALLWAY, $0
 	map_attributes Route40BattleTowerGate, ROUTE_40_BATTLE_TOWER_GATE, $0
 	map_attributes BattleTowerOutside, BATTLE_TOWER_OUTSIDE, $0
-	map_attributes CliffEdgeGate, CLIFF_EDGE_GATE, $9
+	; $00 is the solid black void metatile. $09 is cave floor, which
+	; repeats as noisy ground past the south cliff edge.
+	map_attributes CliffEdgeGate, CLIFF_EDGE_GATE, $0
 	map_attributes CliffCave, CLIFF_CAVE, $9
 	map_attributes ViridianGym, VIRIDIAN_GYM, $0
 	map_attributes ViridianNicknameSpeechHouse, VIRIDIAN_NICKNAME_SPEECH_HOUSE, $0

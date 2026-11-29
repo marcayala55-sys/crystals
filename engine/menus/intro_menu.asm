@@ -171,8 +171,8 @@ ResetWRAM:
 	xor a
 	ld [wPartyCount], a
 	ld [wMonStatusFlags], a
-	inc a ; PLAYER_FEMALE
-	ld [wPlayerGender], a
+	; First photo (leftmost) is the default cursor.
+	ld [wPlayerGender], a ; PLAYER_MALE
 
 	ld hl, wNumItems
 	call _ResetWRAM_InitList

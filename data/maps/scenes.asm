@@ -25,6 +25,7 @@ MapScenes::
 	scene_var CHERRYGROVE_CITY,                  wCherrygroveCitySceneID
 	scene_var CIANWOOD_CITY,                     wCianwoodCitySceneID
 	scene_var CIANWOOD_PLAYERS_HOUSE_1F,         wCianwoodPlayersHouse1FSceneID
+	scene_var CLIFF_EDGE_GATE,                   wCliffEdgeGateSceneID
 	scene_var CINNABAR_LAB,                      wCinnabarLabSceneID
 	scene_var COLOSSEUM,                         wColosseumSceneID
 	scene_var DARK_CAVE_VIOLET_ENTRANCE,         wDarkCaveVioletEntranceSceneID

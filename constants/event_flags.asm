@@ -2478,6 +2478,11 @@
 	const EVENT_GOT_SAFARI_STARTER
 	const EVENT_WARDEN_ESCORT_DONE
 	const EVENT_CIANWOOD_CITY_WARDEN
+	; Set = the greeting Warden inside Cliff Edge Gate has already spoken.
+	const EVENT_CLIFF_EDGE_GATE_WARDEN
+	; Set = hide the Yellow Forest rocket grunt. Cleared once the player
+	; has a starter and the forest plot still wants him there.
+	const EVENT_CLIFF_EDGE_GATE_ROCKET
 
 	const_next $8ff
 DEF NUM_EVENTS EQU const_value ; 2303

@@ -3158,7 +3158,7 @@ endc
 SECTION "_ElmText2", ROMX
 _ElmText2::
 	text "This world is"
-	line "filled with #mon,"
+	line "full of #mon,"
 	cont "wild and free.@"
 	text_end
 

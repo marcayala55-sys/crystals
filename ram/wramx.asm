@@ -1260,6 +1260,7 @@ wRuinsOfAlphResearchCenterSceneID:: db
 wSeagallopFerryGatesSceneID:: db
 wCableCarGatesSceneID:: db
 wCianwoodPlayersHouse1FSceneID:: db
+wCliffEdgeGateSceneID:: db
 wShamoutiHotelRestaurantSceneID:: db
 wSproutTower3FSceneID:: db
 wTeamRocketBaseB2FSceneID:: db

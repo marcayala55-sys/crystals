@@ -1,7 +1,12 @@
 CliffEdgeGate_MapScriptHeader:
 	def_scene_scripts
+	scene_script CliffEdgeGateWardenScene
+	scene_const SCENE_CLIFFEDGEGATE_WARDEN
+	scene_script CliffEdgeGateNoopScene
+	scene_const SCENE_CLIFFEDGEGATE_NOOP
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, CliffEdgeGateRocketCallback
 
 	def_warp_events
 	warp_event 17, 19, CIANWOOD_CITY, 8
@@ -15,7 +20,57 @@ CliffEdgeGate_MapScriptHeader:
 	def_object_events
 	object_event 11, 16, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, CliffEdgeGateReceptionistText, EVENT_YELLOW_FOREST_ROCKET_TAKEOVER
 	object_event  3,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ProfOaksAide3Script, EVENT_YELLOW_FOREST_ROCKET_TAKEOVER
-	object_event 17, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGruntM12, EVENT_CLEARED_YELLOW_FOREST
+	; TODO: show this grunt again when the Yellow Forest rocket plot starts.
+	; Hidden until EVENT_GOT_SAFARI_STARTER, then hidden once the forest is cleared.
+	object_event 17, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGruntM12, EVENT_CLIFF_EDGE_GATE_ROCKET
+	; TODO: art bot — SPRITE_GENTLEMAN is the Warden placeholder.
+	object_event 16, 18, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateWardenIntro, EVENT_CLIFF_EDGE_GATE_WARDEN
+	object_event  3, 19, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateWardenBlock, EVENT_GOT_SAFARI_STARTER
+
+	object_const_def
+	const CLIFFEDGEGATE_RECEPTIONIST
+	const CLIFFEDGEGATE_SCIENTIST
+	const CLIFFEDGEGATE_ROCKET
+	const CLIFFEDGEGATE_WARDEN
+
+CliffEdgeGateRocketCallback:
+	checkevent EVENT_GOT_SAFARI_STARTER
+	iffalsefwd .Hide
+	checkevent EVENT_CLEARED_YELLOW_FOREST
+	iftruefwd .Hide
+	appear CLIFFEDGEGATE_ROCKET
+	endcallback
+
+.Hide:
+	disappear CLIFFEDGEGATE_ROCKET
+	endcallback
+
+CliffEdgeGateWardenScene:
+	turnobject PLAYER, LEFT
+	showtext CliffEdgeGateWardenIntroText
+	disappear CLIFFEDGEGATE_WARDEN
+	setscene SCENE_CLIFFEDGEGATE_NOOP
+	end
+
+CliffEdgeGateNoopScene:
+	end
+
+CliffEdgeGateWardenIntro:
+	jumptextfaceplayer CliffEdgeGateWardenIntroText
+
+CliffEdgeGateWardenBlock:
+	jumptextfaceplayer CliffEdgeGateWardenBlockText
+
+CliffEdgeGateWardenIntroText:
+	text "The ZONE is just"
+	line "ahead. Once it's"
+	cont "built, that is!"
+	done
+
+CliffEdgeGateWardenBlockText:
+	text "Not that way!"
+	line "The ZONE first."
+	done
 
 ProfOaksAide3Script:
 	faceplayer
