@@ -292,4 +292,13 @@ PokemonNames::
 	rawchar "Farigiraf@"
 	rawchar "Clodsire@@"
 	rawchar "Annihilape"
+	rawchar "Wingull@@@"
+	rawchar "Pelipper@@"
+	rawchar "Wattrel@@@"
+	rawchar "Kilowatrel" ; Kilowattrel
+	rawchar "Crabrawler"
+	rawchar "Crabominab" ; Crabominable
+	rawchar "Sandile@@@"
+	rawchar "Krokorok@@"
+	rawchar "Krookodile"
 	assert_table_length NUM_SPECIES + 1

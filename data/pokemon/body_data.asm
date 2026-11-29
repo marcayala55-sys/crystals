@@ -298,6 +298,15 @@ PokemonBodyData:
 	body_data  32, 1600, QUADRUPED,    YELLOW ; FARIGIRAF
 	body_data  18, 2230, QUADRUPED,    BROWN  ; CLODSIRE
 	body_data  12,  560, BIPEDAL_TAIL, GRAY   ; ANNIHILAPE
+	body_data   6,   95, WINGS,        BLUE   ; WINGULL
+	body_data  12,  280, WINGS,        YELLOW ; PELIPPER
+	body_data   4,   36, WINGS,        BLACK  ; WATTREL
+	body_data  14,  386, WINGS,        YELLOW ; KILOWATTREL
+	body_data   6,   70, INSECTOID,    RED    ; CRABRAWLER
+	body_data  17, 1800, INSECTOID,    WHITE  ; CRABOMINABLE
+	body_data   7,  152, QUADRUPED,    BROWN  ; SANDILE
+	body_data  10,  334, QUADRUPED,    BROWN  ; KROKOROK
+	body_data  15,  963, QUADRUPED,    RED    ; KROOKODILE
 	assert_table_length NUM_SPECIES
 
 	body_data  65, 2350, SERPENTINE,   RED    ; GYARADOS (GYARADOS_RED_FORM)

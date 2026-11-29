@@ -295,6 +295,15 @@ MiniIconPointers:
 	mini_icon Farigiraf
 	mini_icon Clodsire
 	mini_icon Annihilape
+	mini_icon Wingull
+	mini_icon Pelipper
+	mini_icon Wattrel
+	mini_icon Kilowattrel
+	mini_icon Crabrawler
+	mini_icon Crabominable
+	mini_icon Sandile
+	mini_icon Krokorok
+	mini_icon Krookodile
 	assert_table_length NUM_SPECIES
 
 	mini_icon UnownB

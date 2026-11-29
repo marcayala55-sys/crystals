@@ -295,6 +295,15 @@ PokemonPicPointers::
 	pics Farigiraf
 	pics Clodsire
 	pics Annihilape
+	pics Wingull
+	pics Pelipper
+	pics Wattrel
+	pics Kilowattrel
+	pics Crabrawler
+	pics Crabominable
+	pics Sandile
+	pics Krokorok
+	pics Krookodile
 	assert_table_length NUM_SPECIES
 
 	pics UnownB

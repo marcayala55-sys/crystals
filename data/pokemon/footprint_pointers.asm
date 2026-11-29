@@ -292,6 +292,15 @@ FootprintPointers::
 	fardw FarigirafFootprint
 	fardw ClodsireFootprint
 	fardw AnnihilapeFootprint
+	fardw WingullFootprint
+	fardw PelipperFootprint
+	fardw WattrelFootprint
+	fardw KilowattrelFootprint
+	fardw CrabrawlerFootprint
+	fardw CrabominableFootprint
+	fardw SandileFootprint
+	fardw KrokorokFootprint
+	fardw KrookodileFootprint
 	assert_table_length NUM_SPECIES
 
 	fardw GyaradosFootprint

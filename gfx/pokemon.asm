@@ -1902,6 +1902,51 @@ AnnihilapeFrontpic: INCBIN "gfx/pokemon/annihilape/front.animated.2bpp.lzp"
 AnnihilapeBackpic:  INCBIN "gfx/pokemon/annihilape/back.2bpp.lzp"
 AnnihilapeFrames:   INCLUDE "gfx/pokemon/annihilape/frames.asm"
 
+SECTION "Wingull Pics", ROMX
+WingullFrontpic: INCBIN "gfx/pokemon/wingull/front.animated.2bpp.lzp"
+WingullBackpic:  INCBIN "gfx/pokemon/wingull/back.2bpp.lzp"
+WingullFrames:   INCLUDE "gfx/pokemon/wingull/frames.asm"
+
+SECTION "Pelipper Pics", ROMX
+PelipperFrontpic: INCBIN "gfx/pokemon/pelipper/front.animated.2bpp.lzp"
+PelipperBackpic:  INCBIN "gfx/pokemon/pelipper/back.2bpp.lzp"
+PelipperFrames:   INCLUDE "gfx/pokemon/pelipper/frames.asm"
+
+SECTION "Wattrel Pics", ROMX
+WattrelFrontpic: INCBIN "gfx/pokemon/wattrel/front.animated.2bpp.lzp"
+WattrelBackpic:  INCBIN "gfx/pokemon/wattrel/back.2bpp.lzp"
+WattrelFrames:   INCLUDE "gfx/pokemon/wattrel/frames.asm"
+
+SECTION "Kilowattrel Pics", ROMX
+KilowattrelFrontpic: INCBIN "gfx/pokemon/kilowattrel/front.animated.2bpp.lzp"
+KilowattrelBackpic:  INCBIN "gfx/pokemon/kilowattrel/back.2bpp.lzp"
+KilowattrelFrames:   INCLUDE "gfx/pokemon/kilowattrel/frames.asm"
+
+SECTION "Crabrawler Pics", ROMX
+CrabrawlerFrontpic: INCBIN "gfx/pokemon/crabrawler/front.animated.2bpp.lzp"
+CrabrawlerBackpic:  INCBIN "gfx/pokemon/crabrawler/back.2bpp.lzp"
+CrabrawlerFrames:   INCLUDE "gfx/pokemon/crabrawler/frames.asm"
+
+SECTION "Crabominable Pics", ROMX
+CrabominableFrontpic: INCBIN "gfx/pokemon/crabominable/front.animated.2bpp.lzp"
+CrabominableBackpic:  INCBIN "gfx/pokemon/crabominable/back.2bpp.lzp"
+CrabominableFrames:   INCLUDE "gfx/pokemon/crabominable/frames.asm"
+
+SECTION "Sandile Pics", ROMX
+SandileFrontpic: INCBIN "gfx/pokemon/sandile/front.animated.2bpp.lzp"
+SandileBackpic:  INCBIN "gfx/pokemon/sandile/back.2bpp.lzp"
+SandileFrames:   INCLUDE "gfx/pokemon/sandile/frames.asm"
+
+SECTION "Krokorok Pics", ROMX
+KrokorokFrontpic: INCBIN "gfx/pokemon/krokorok/front.animated.2bpp.lzp"
+KrokorokBackpic:  INCBIN "gfx/pokemon/krokorok/back.2bpp.lzp"
+KrokorokFrames:   INCLUDE "gfx/pokemon/krokorok/frames.asm"
+
+SECTION "Krookodile Pics", ROMX
+KrookodileFrontpic: INCBIN "gfx/pokemon/krookodile/front.animated.2bpp.lzp"
+KrookodileBackpic:  INCBIN "gfx/pokemon/krookodile/back.2bpp.lzp"
+KrookodileFrames:   INCLUDE "gfx/pokemon/krookodile/frames.asm"
+
 SECTION "SneaselPlain Pics", ROMX
 SneaselPlainFrontpic: INCBIN "gfx/pokemon/sneasel_plain/front.animated.2bpp.lzp"
 SneaselPlainBackpic:  INCBIN "gfx/pokemon/sneasel_plain/back.2bpp.lzp"

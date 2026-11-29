@@ -292,6 +292,15 @@ PokedexDataPointerTable:
 	dba FarigirafPokedexEntry
 	dba ClodsirePokedexEntry
 	dba AnnihilapePokedexEntry
+	dba WingullPokedexEntry
+	dba PelipperPokedexEntry
+	dba WattrelPokedexEntry
+	dba KilowattrelPokedexEntry
+	dba CrabrawlerPokedexEntry
+	dba CrabominablePokedexEntry
+	dba SandilePokedexEntry
+	dba KrokorokPokedexEntry
+	dba KrookodilePokedexEntry
 	assert_table_length NUM_SPECIES
 
 	dba GyaradosRedPokedexEntry

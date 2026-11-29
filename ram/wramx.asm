@@ -990,9 +990,6 @@ wBugContestSecsRemaining:: db
 
 wMapStatusEnd::
 
-	ds 2 ; unused
-
-
 SECTION "Game Data", WRAMX
 
 wGameData::

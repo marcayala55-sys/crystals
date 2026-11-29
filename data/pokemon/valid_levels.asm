@@ -296,4 +296,13 @@ endc
 	db  32, 100 ; Farigiraf
 	db  20, 100 ; Clodsire
 	db  56, 100 ; Annihilape
+	db   1, 100 ; Wingull
+	db  25, 100 ; Pelipper
+	db   1, 100 ; Wattrel
+	db  25, 100 ; Kilowattrel
+	db   1, 100 ; Crabrawler
+	db  30, 100 ; Crabominable
+	db   1, 100 ; Sandile
+	db  29, 100 ; Krokorok
+	db  40, 100 ; Krookodile
 	assert_table_length NUM_SPECIES

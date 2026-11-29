@@ -295,6 +295,15 @@ EvosAttacksPointers::
 	dw FarigirafEvosAttacks
 	dw ClodsireEvosAttacks
 	dw AnnihilapeEvosAttacks
+	dw WingullEvosAttacks
+	dw PelipperEvosAttacks
+	dw WattrelEvosAttacks
+	dw KilowattrelEvosAttacks
+	dw CrabrawlerEvosAttacks
+	dw CrabominableEvosAttacks
+	dw SandileEvosAttacks
+	dw KrokorokEvosAttacks
+	dw KrookodileEvosAttacks
 	assert_table_length NUM_SPECIES
 
 	dw GyaradosEvosAttacks

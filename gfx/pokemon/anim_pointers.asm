@@ -291,6 +291,15 @@ AnimationPointers:
 	dw FarigirafAnimation
 	dw ClodsireAnimation
 	dw AnnihilapeAnimation
+	dw WingullAnimation
+	dw PelipperAnimation
+	dw WattrelAnimation
+	dw KilowattrelAnimation
+	dw CrabrawlerAnimation
+	dw CrabominableAnimation
+	dw SandileAnimation
+	dw KrokorokAnimation
+	dw KrookodileAnimation
 	assert_table_length NUM_SPECIES
 
 	dw UnownBAnimation

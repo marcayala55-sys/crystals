@@ -2271,29 +2271,29 @@
 	def_grass_wildmons CIANWOOD_CLIFFS
 	db 10 percent ; encounter rate
 	; morn
+	wildmon 3, WINGULL
+	wildmon 4, KRABBY
 	wildmon 3, PIDGEY
-	wildmon 3, SENTRET
-	wildmon 4, MANKEY
-	wildmon 4, SPEAROW
-	wildmon 5, MACHOP
-	wildmon 5, LEDYBA
-	wildmon 7, MAREEP
+	wildmon 4, SENTRET
+	wildmon 5, AZURILL
+	wildmon 2, WATTREL
+	wildmon 2, CRABRAWLER
 	; day
-	wildmon 3, RATTATA
-	wildmon 3, SENTRET
-	wildmon 4, PIDGEY
-	wildmon 4, MANKEY
-	wildmon 5, MACHOP
-	wildmon 5, MEOWTH
-	wildmon 8, SNUBBULL
+	wildmon 3, WINGULL
+	wildmon 4, KRABBY
+	wildmon 3, PIDGEY
+	wildmon 4, SENTRET
+	wildmon 5, AZURILL
+	wildmon 2, WATTREL
+	wildmon 2, CRABRAWLER
 	; nite
 	wildmon 3, HOOTHOOT
-	wildmon 3, RATTATA
-	wildmon 4, SPINARAK
 	wildmon 4, MEOWTH
-	wildmon 5, MACHOP
-	wildmon 6, MAGNEMITE
-	wildmon 7, MAREEP
+	wildmon 3, POLIWAG
+	wildmon 4, RATTATA
+	wildmon 5, SANDILE
+	wildmon 4, MURKROW
+	wildmon 4, FARFETCH_D
 	end_grass_wildmons
 
 	def_grass_wildmons JOHTO_SAFARI_MEADOW
