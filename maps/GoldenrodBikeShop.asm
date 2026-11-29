@@ -26,26 +26,15 @@ GoldenrodBikeShop_MapScriptHeader:
 
 GoldenrodBikeShopClerkScript:
 	checkevent EVENT_GOT_BICYCLE
-	iftrue_jumptextfaceplayer GoldenrodBikeShopClerkFirstRateBikesText
-	faceplayer
-	opentext
-	writetext GoldenrodBikeShopClerkIntroText
-	yesorno
-	iffalse_jumpopenedtext GoldenrodBikeShopClerkRefusedText
-	writetext GoldenrodBikeShopClerkAgreedText
-	promptbutton
-	waitsfx
-	verbosegivekeyitem BICYCLE
-	setflag ENGINE_BIKE_SHOP_CALL_ENABLED
-	setevent EVENT_GOT_BICYCLE
-	jumpthisopenedtext
+	iftrue_jumptextfaceplayer GoldenrodBikeShopClerkHaveOneText
+	jumptextfaceplayer GoldenrodBikeShopClerkIntroText
 
-GoldenrodBikeShopClerkFirstRateBikesText:
-	text "My Bicycles are"
-	line "first-rate! You"
+GoldenrodBikeShopClerkHaveOneText:
+	text "Oh! You already"
+	line "have a Bicycle."
 
-	para "can ride them"
-	line "anywhere."
+	para "Take good care"
+	line "of it."
 	done
 
 GoldenrodBikeShopClerkIntroText:
@@ -55,26 +44,6 @@ GoldenrodBikeShopClerkIntroText:
 	para "but I can't sell"
 	line "my Bicycles."
 	cont "Why is that?"
-
-	para "Could you ride a"
-	line "Bicycle and adver-"
-	cont "tise for me?"
-	done
-
-GoldenrodBikeShopClerkAgreedText:
-	text "Really? Great!"
-
-	para "Give me your name"
-	line "and phone number,"
-
-	para "and I'll loan you"
-	line "a Bicycle."
-	done
-
-GoldenrodBikeShopClerkRefusedText:
-	text "…sigh… Oh, for"
-	line "the kindness of"
-	cont "people…"
 	done
 
 GoldenrodBikeShopBicycleText:

@@ -47,8 +47,7 @@ SafariTutorialEnsureMon:
 	ld [wGiftMonBall], a
 	ld a, $fe
 	ldh [hScriptVar], a
-	farcall GivePoke
-	ret
+	farjp GivePoke
 
 ; The lesson catch is only a demonstration. Drop the helper and the Sentret.
 SafariTutorialClearHelper:

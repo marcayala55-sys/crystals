@@ -59,6 +59,13 @@ FindKeyItemInBallScript::
 	ld a, [wItemBallItemID]
 	ld [wCurKeyItem], a
 	call ReceiveKeyItem
+	ld a, [wCurKeyItem]
+	cp BICYCLE
+	jr nz, .not_bicycle
+	ld b, SET_FLAG
+	ld de, EVENT_GOT_BICYCLE
+	call EventFlagAction
+.not_bicycle
 	ld a, $1
 	ldh [hScriptVar], a
 	ret

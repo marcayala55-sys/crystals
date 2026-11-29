@@ -33,7 +33,7 @@ endr
 	bg_event 20, 34, BGEVENT_JUMPTEXT, CianwoodCitySignText
 	bg_event  9, 43, BGEVENT_JUMPTEXT, CianwoodGymSignText
 	bg_event 18, 47, BGEVENT_JUMPTEXT, CianwoodPlayersHouseSignText
-	bg_event 18, 33, BGEVENT_JUMPTEXT, CianwoodChucksHouseSignText
+	bg_event 18, 34, BGEVENT_JUMPTEXT, CianwoodChucksHouseSignText
 	bg_event 15, 14, BGEVENT_JUMPTEXT, CianwoodCliffStairSignText
 	bg_event 12, 31, BGEVENT_JUMPTEXT, CianwoodPhotoStudioSignText
 	bg_event  6, 26, BGEVENT_JUMPTEXT, CianwoodCliffEdgeGateSignText
@@ -61,9 +61,9 @@ endr
 	; TODO: art bot — SPRITE_GENTLEMAN is a 16x16 placeholder for the Warden.
 	object_event 12, 49, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CianwoodCityWarden, EVENT_CIANWOOD_CITY_WARDEN
 	; TODO: art bot — SPRITE_MAYLENE stands in for Korrina.
-	object_event 22, 47, SPRITE_MAYLENE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CianwoodCityKorrina, EVENT_CIANWOOD_KORRINA
+	object_event 22, 44, SPRITE_MAYLENE, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CianwoodCityKorrina, EVENT_CIANWOOD_KORRINA
 	object_event 21, 47, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, CianwoodSkiffCaptainScript, -1
-	object_event 12, 49, SPRITE_FLOATING_BALL, SPRITEMOVEDATA_STILL, 0, 0, -1, PAL_NPC_ENV_GREEN, OBJECTTYPE_SCRIPT, 0, CianwoodBicycleScript, EVENT_CIANWOOD_BICYCLE_BALL
+	keyitemball_event 12, 49, BICYCLE, EVENT_CIANWOOD_BICYCLE_BALL
 
 	object_const_def
 	const CIANWOODCITY_EUSINE
@@ -96,16 +96,34 @@ CianwoodCityKorrinaRunsScene:
 	end
 
 CianwoodKorrinaRunMovement:
-rept 6
+rept 3
+	fast_step_left
+endr
+rept 4
+	fast_step_down
+endr
+rept 2
+	fast_step_left
+endr
+	fast_step_down
+rept 2
 	fast_step_left
 endr
 	step_end
 
 CianwoodKorrinaToHouseMovement:
+rept 4
 	step_right
+endr
+rept 4
+	step_up
+endr
 	step_right
-	step_right
-rept 13
+rept 6
+	step_up
+endr
+	step_left
+rept 5
 	step_up
 endr
 	step_end
@@ -449,40 +467,6 @@ CianwoodGrannyAfterText:
 
 	para "Always asked for"
 	line "seconds."
-	done
-
-CianwoodBicycleScript:
-	opentext
-	writetext CianwoodBicycleFoundText
-	yesorno
-	iffalsefwd .No
-	verbosegivekeyitem BICYCLE
-	setevent EVENT_GOT_BICYCLE
-	setevent EVENT_CIANWOOD_BICYCLE_BALL
-	writetext CianwoodBicycleGotText
-	waitbutton
-	closetext
-	end
-.No:
-	endtext
-
-CianwoodBicycleFoundText:
-	text "An old delivery"
-	line "BICYCLE leans on"
-	cont "the fence."
-
-	para "A tag reads:"
-	line "'For whoever needs"
-	cont "it next.'"
-	done
-
-CianwoodBicycleGotText:
-	text "<PLAYER> found"
-	line "a BICYCLE!"
-
-	para "The BICYCLE can be"
-	line "registered to a"
-	cont "button."
 	done
 
 CianwoodSkiffCaptainScript:
