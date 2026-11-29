@@ -2484,5 +2484,24 @@
 	; has a starter and the forest plot still wants him there.
 	const EVENT_CLIFF_EDGE_GATE_ROCKET
 
-	const_next $8ff
-DEF NUM_EVENTS EQU const_value ; 2303
+	; Chapter 1. Set = hidden, except where noted.
+	const EVENT_CHUCK_DIED
+	const EVENT_CIANWOOD_AFTER_CHUCK
+	const EVENT_CIANWOOD_JASMINE_PRESENT
+	const EVENT_CIANWOOD_BICYCLE_BALL
+	const EVENT_CIANWOOD_MOM_GIFT
+	const EVENT_CIANWOOD_GRANNY_BERRIES
+	const EVENT_CIANWOOD_CLIFFS_POTION
+	const EVENT_CIANWOOD_CLIFFS_POKE_BALLS
+	const EVENT_CIANWOOD_CLIFFS_HIDDEN_STARDUST
+	const EVENT_BEAT_YOUNGSTER_KAI
+	const EVENT_BEAT_LASS_MIA
+	const EVENT_BEAT_BLACKBELT_T_REN
+	const EVENT_BEAT_FISHER_OTIS
+	const EVENT_CIANWOOD_SKIFF_OPEN
+	; Set = the Route 47 keeper has stepped aside (2 badges).
+	const EVENT_ROUTE_47_OPEN
+
+	; 64 new flag slots (8 bytes). Upstream save checksums are updated to match.
+	const_next $93f
+DEF NUM_EVENTS EQU const_value ; 2367
