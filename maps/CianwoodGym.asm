@@ -30,6 +30,8 @@ CianwoodGym_MapScriptHeader:
 	object_event  9,  6, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerBlackbeltNob, -1
 	object_event 20,  6, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 2, GenericTrainerBlackbeltLung, -1
 	object_event 15, 15, SPRITE_BLACK_BELT, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_COMMAND, jumptextfaceplayer, CianwoodGymBlackBeltText, -1
+	; TODO: art bot — SPRITE_MAYLENE stands in for Korrina.
+	object_event 16, 15, SPRITE_MAYLENE, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, CianwoodGymKorrinaScript, EVENT_CIANWOOD_AFTER_CHUCK
 
 	object_const_def
 	const CIANWOODGYM_CHUCK1
@@ -40,7 +42,38 @@ CianwoodGym_MapScriptHeader:
 	const CIANWOODGYM_BOULDER4
 	const CIANWOODGYM_BOULDER5
 
+CianwoodGymKorrinaScript:
+	faceplayer
+	readvar VAR_BADGES
+	ifless 2, .NotYet
+	jumptext CianwoodGymKorrinaReadyText
+.NotYet:
+	jumptext CianwoodGymKorrinaText
+
+CianwoodGymKorrinaText:
+	text "Korrina: The GYM's"
+	line "open, but I won't"
+	cont "battle you yet."
+
+	para "Get 2 BADGES."
+	line "Then show me what"
+	cont "you've got!"
+	done
+
+CianwoodGymKorrinaReadyText:
+	text "Korrina: Two"
+	line "BADGES. Good."
+
+	para "The real match"
+	line "waits for later."
+	done
+
 CianwoodGymBouldersCallback:
+	checkevent EVENT_CHUCK_DIED
+	iffalsefwd .ChuckHere
+	disappear CIANWOODGYM_CHUCK1
+	disappear CIANWOODGYM_CHUCK2
+.ChuckHere:
 	checkevent EVENT_BOULDERS_IN_CIANWOOD_GYM
 	iftruefwd .WaterfallBlocked
 	setevent EVENT_TEMPORARY_UNTIL_MAP_RELOAD_4
@@ -346,11 +379,13 @@ BlackbeltLungBeatenText:
 	done
 
 CianwoodGymBlackBeltText:
-	text "The Gym guide is"
-	line "too scared of us"
-	cont "to stay here."
+	text "Black Belt: The"
+	line "MASTER trained"
+	cont "here since before"
+	cont "I was born."
 
-	para "What a wimp!"
+	para "We'll keep the"
+	line "lights on."
 	done
 
 CianwoodGymChuckTrainingText:

@@ -47,6 +47,9 @@
 	const WHIRL_ISLANDS      ; 2b
 	const ROUTE_41           ; 2c
 	const CIANWOOD_CITY      ; 2d
+	const JOHTO_SAFARI_ZONE
+	const SAFARI_CAVE
+	const CIANWOOD_CLIFFS
 	const CLIFF_EDGE_GATE    ; 2e
 	const ROUTE_47           ; 2f
 	const CLIFF_CAVE         ; 30

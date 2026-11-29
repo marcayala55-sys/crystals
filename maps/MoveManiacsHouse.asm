@@ -41,15 +41,16 @@ MoveReminderScript:
 	jumpopenedtext MoveReminderCancelText
 
 MoveReminderIntroText::
-	text "Me? I'm the"
-	line "Move Maniac."
+	text "Move Maniac: I"
+	line "can teach old"
+	cont "moves to your"
+	cont "#mon."
 
-	para "I'll make your"
-	line "#mon remember"
+	para "I learned them all"
+	line "from CHUCK's"
+	cont "students."
 
-	para "a move if you'll"
-	line "trade me a"
-	cont "Gold Leaf!"
+	para "Bring a Gold Leaf."
 	done
 
 MoveReminderPromptText::

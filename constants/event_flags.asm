@@ -2501,6 +2501,8 @@
 	const EVENT_CIANWOOD_SKIFF_OPEN
 	; Set = the Route 47 keeper has stepped aside (2 badges).
 	const EVENT_ROUTE_47_OPEN
+	const EVENT_SAFARI_CAVE_WARDEN
+	const EVENT_CIANWOOD_KORRINA
 
 	; 64 new flag slots (8 bytes). Upstream save checksums are updated to match.
 	const_next $93f

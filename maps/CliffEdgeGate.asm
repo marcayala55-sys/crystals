@@ -9,7 +9,7 @@ CliffEdgeGate_MapScriptHeader:
 	callback MAPCALLBACK_OBJECTS, CliffEdgeGateRocketCallback
 
 	def_warp_events
-	warp_event 17, 19, CIANWOOD_CITY, 8
+	warp_event 17, 19, SAFARI_CAVE, 2
 	warp_event  3, 19, ROUTE_47, 1
 
 	def_coord_events
@@ -23,15 +23,13 @@ CliffEdgeGate_MapScriptHeader:
 	; TODO: show this grunt again when the Yellow Forest rocket plot starts.
 	; Hidden until EVENT_GOT_SAFARI_STARTER, then hidden once the forest is cleared.
 	object_event 17, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGruntM12, EVENT_CLIFF_EDGE_GATE_ROCKET
-	; TODO: art bot — SPRITE_GENTLEMAN is the Warden placeholder.
-	object_event 16, 18, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateWardenIntro, EVENT_CLIFF_EDGE_GATE_WARDEN
-	object_event  3, 19, SPRITE_GENTLEMAN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_BROWN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateWardenBlock, EVENT_GOT_SAFARI_STARTER
+	object_event  3, 19, SPRITE_SAFARI_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateKeeperScript, EVENT_ROUTE_47_OPEN
 
 	object_const_def
 	const CLIFFEDGEGATE_RECEPTIONIST
 	const CLIFFEDGEGATE_SCIENTIST
 	const CLIFFEDGEGATE_ROCKET
-	const CLIFFEDGEGATE_WARDEN
+	const CLIFFEDGEGATE_KEEPER
 
 CliffEdgeGateRocketCallback:
 	checkevent EVENT_GOT_SAFARI_STARTER
@@ -46,30 +44,36 @@ CliffEdgeGateRocketCallback:
 	endcallback
 
 CliffEdgeGateWardenScene:
-	turnobject PLAYER, LEFT
-	showtext CliffEdgeGateWardenIntroText
-	disappear CLIFFEDGEGATE_WARDEN
-	setscene SCENE_CLIFFEDGEGATE_NOOP
-	end
-
 CliffEdgeGateNoopScene:
 	end
 
-CliffEdgeGateWardenIntro:
-	jumptextfaceplayer CliffEdgeGateWardenIntroText
+; 2-badge block stays on the Route 47 warp (Paul's call).
+CliffEdgeGateKeeperScript:
+	faceplayer
+	readvar VAR_BADGES
+	ifless 2, .Blocked
+	showtext SafariCaveKeeperOpenText
+	setevent EVENT_ROUTE_47_OPEN
+	disappear CLIFFEDGEGATE_KEEPER
+	end
+.Blocked:
+	jumptext SafariCaveKeeperText
 
-CliffEdgeGateWardenBlock:
-	jumptextfaceplayer CliffEdgeGateWardenBlockText
+SafariCaveKeeperText:
+	text "Sorry! Route 47's"
+	line "cliffs are closed"
+	cont "to trainers with"
+	cont "under 2 BADGES."
 
-CliffEdgeGateWardenIntroText:
-	text "The ZONE is just"
-	line "ahead. Once it's"
-	cont "built, that is!"
+	para "Chuck's old rule."
+	line "Come back with"
+	cont "more experience."
 	done
 
-CliffEdgeGateWardenBlockText:
-	text "Not that way!"
-	line "The ZONE first."
+SafariCaveKeeperOpenText:
+	text "You've earned the"
+	line "badges. Go on, the"
+	cont "cliffs are yours."
 	done
 
 ProfOaksAide3Script:

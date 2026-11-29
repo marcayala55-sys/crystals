@@ -512,12 +512,13 @@ ENDM
 	map_const MANIAS_HOUSE,                                4,  4 ;  3
 	map_const CIANWOOD_GYM,                               14,  9 ;  4
 	map_const CIANWOOD_POKECENTER_1F,                      6,  4 ;  5
-	map_const CIANWOOD_PHARMACY,                           4,  4 ;  6
+	map_const CIANWOOD_CHUCKS_HOUSE,                       4,  4 ;  6
 	map_const CIANWOOD_CITY_PHOTO_STUDIO,                  4,  4 ;  7
 	map_const CIANWOOD_LUGIA_SPEECH_HOUSE,                 4,  4 ;  8
 	map_const MOVE_MANIACS_HOUSE,                          4,  4 ;  9
 	map_const CIANWOOD_PLAYERS_HOUSE_1F,                   6,  4 ; 10
 	map_const CIANWOOD_PLAYERS_HOUSE_2F,                   4,  3 ; 11
+	map_const CIANWOOD_CLIFFS,                            15, 12 ; 12
 
 	newgroup                                                     ; 23
 	map_const ROUTE_2_SOUTH,                              12, 18 ;  1
@@ -723,4 +724,9 @@ ENDM
 	map_const ROUTE_35_NATIONAL_PARK_GATE,                10,  4 ;  3
 	map_const ROUTE_36_NATIONAL_PARK_GATE,                 5,  4 ;  4
 
-DEF NUM_MAP_GROUPS EQU const_value ; 37
+	newgroup                                                     ; 42
+	map_const SAFARI_CAVE,                                12,  8 ;  1
+	map_const JOHTO_SAFARI_MEADOW,                        14, 12 ;  2
+	map_const JOHTO_SAFARI_LODGE,                          5,  4 ;  3
+
+DEF NUM_MAP_GROUPS EQU const_value ; 42

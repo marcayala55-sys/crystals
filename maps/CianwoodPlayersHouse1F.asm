@@ -127,7 +127,20 @@ CianwoodPlayersHouse1FTVScript:
 CianwoodMomScript:
 	faceplayer
 	checkscene
-	iffalsefwd .MomEvent
+	iffalsefwd CianwoodMomEvent
+	checkevent EVENT_CHUCK_DIED
+	iffalsefwd .BeforeFuneral
+	checkevent EVENT_CIANWOOD_MOM_GIFT
+	iftrue_jumptext CianwoodMomRepeatText
+	opentext
+	writetext CianwoodMomAfterFuneralText
+	promptbutton
+	verbosegiveitems POTION, 3, iffalsefwd .BagFull
+	setevent EVENT_CIANWOOD_MOM_GIFT
+	waitendtext
+.BagFull:
+	endtext
+.BeforeFuneral:
 	jumpthistext
 
 	text "The Warden is"
@@ -136,7 +149,24 @@ CianwoodMomScript:
 	para "Go on, <PLAYER>!"
 	done
 
-.MomEvent:
+CianwoodMomAfterFuneralText:
+	text "MOM: I heard about"
+	line "Chuck. He saved my"
+	cont "knees once."
+
+	para "Take these. And"
+	line "my old delivery"
+	cont "BIKE is parked by"
+	cont "the pier steps."
+	done
+
+CianwoodMomRepeatText:
+	text "MOM: The BIKE is"
+	line "yours. It beats"
+	cont "walking there."
+	done
+
+CianwoodMomEvent:
 	playmusic MUSIC_MOM
 	sjump CianwoodMomEventScript
 

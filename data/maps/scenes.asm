@@ -26,6 +26,11 @@ MapScenes::
 	scene_var CIANWOOD_CITY,                     wCianwoodCitySceneID
 	scene_var CIANWOOD_PLAYERS_HOUSE_1F,         wCianwoodPlayersHouse1FSceneID
 	scene_var CLIFF_EDGE_GATE,                   wCliffEdgeGateSceneID
+	scene_var SAFARI_CAVE,                       wSafariCaveSceneID
+	scene_var JOHTO_SAFARI_MEADOW,               wJohtoSafariMeadowSceneID
+	scene_var JOHTO_SAFARI_LODGE,                wJohtoSafariLodgeSceneID
+	scene_var CIANWOOD_CHUCKS_HOUSE,             wCianwoodChucksHouseSceneID
+	scene_var CIANWOOD_POKECENTER_1F,            wCianwoodPokeCenter1FSceneID
 	scene_var CINNABAR_LAB,                      wCinnabarLabSceneID
 	scene_var COLOSSEUM,                         wColosseumSceneID
 	scene_var DARK_CAVE_VIOLET_ENTRANCE,         wDarkCaveVioletEntranceSceneID
