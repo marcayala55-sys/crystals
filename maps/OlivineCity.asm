@@ -50,6 +50,7 @@ OlivineCity_MapScriptHeader:
 	object_event  8, 21, SPRITE_CUTE_GIRL, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, (1 << MORN) | (1 << DAY) | (1 << EVE), PAL_NPC_BROWN, OBJECTTYPE_COMMAND, jumptextfaceplayer, OlivineCityLass2Text, -1
 	smashrock_event 52, 23
 	smashrock_event 55, 26
+	object_event 17, 27, SPRITE_SAILOR, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, OlivineSkiffSailorScript, -1
 
 	object_const_def
 	const OLIVINECITY_OLIVINE_RIVAL
@@ -57,6 +58,53 @@ OlivineCity_MapScriptHeader:
 OlivineCityFlyPoint:
 	setflag ENGINE_FLYPOINT_OLIVINE
 	endcallback
+
+OlivineSkiffSailorScript:
+	faceplayer
+	checkevent EVENT_CIANWOOD_SKIFF_OPEN
+	iffalse_jumptext OlivineSkiffClosedText
+	opentext
+	writetext OlivineSkiffSailorText
+	yesorno
+	iffalsefwd .No
+	closetext
+	special Special_FadeOutMusic
+	special Special_FadeBlackQuickly
+	opentext
+	writetext OlivineSkiffReturnText
+	waitbutton
+	closetext
+	playmusic MUSIC_NONE
+	pause 60
+	warpfacing DOWN, CIANWOOD_CITY, 20, 46
+	end
+.No:
+	jumpopenedtext OlivineSkiffNoText
+
+OlivineSkiffSailorText:
+	text "Sailor: The skiff"
+	line "back to CIANWOOD."
+
+	para "Free for JASMINE's"
+	line "friends. Want a"
+	cont "ride?"
+	done
+
+OlivineSkiffClosedText:
+	text "Sailor: The skiff"
+	line "isn't running."
+	done
+
+OlivineSkiffReturnText:
+	text "The skiff turns"
+	line "back toward"
+	cont "CIANWOOD."
+	done
+
+OlivineSkiffNoText:
+	text "Sailor: Suit"
+	line "yourself."
+	done
 
 OlivineCityLighthouseCallback:
 	checkevent EVENT_JASMINE_RETURNED_TO_GYM
@@ -196,79 +244,34 @@ OlivineCityMovementData_RivalLeavesLighthouse:
 	step_end
 
 OlivineCityRivalGymText:
-	text "…"
+	text "Silver: ..."
 
-	para "You again?"
+	para "I'm Silver. The"
+	line "League is waiting,"
+	cont "and I will stand"
+	cont "at the top of it."
 
-	para "There's no need to"
-	line "panic. I don't"
+	para "Jasmine isn't in"
+	line "the GYM. She's at"
+	cont "the LIGHTHOUSE."
 
-	para "bother with wimps"
-	line "like you."
-
-	para "Speaking of weak-"
-	line "lings, the city's"
-
-	para "Gym Leader isn't"
-	line "here."
-
-	para "Supposedly taking"
-	line "care of a sick"
-
-	para "#mon at the"
-	line "Lighthouse."
-
-	para "Humph! Boo-hoo!"
-	line "Just let sick"
-	cont "#mon go!"
-
-	para "A #mon that"
-	line "can't battle is"
-	cont "worthless!"
-
-	para "Why don't you go"
-	line "train at the"
-	cont "Lighthouse?"
-
-	para "Who knows. It may"
-	line "make you a bit"
-	cont "less weak!"
+	para "Go. Don't waste"
+	line "her time, or mine."
 	done
 
 OlivineCityRivalLighthouseText:
-	text "…"
+	text "Silver: ..."
 
-	para "You again?"
+	para "Jasmine is inside"
+	line "with a sick"
+	cont "#mon."
 
-	para "There's no need to"
-	line "panic. I don't"
+	para "A Champion looks"
+	line "after their own."
+	cont "Remember that."
 
-	para "bother with wimps"
-	line "like you."
-
-	para "Speaking of weak-"
-	line "lings, the city's"
-
-	para "Gym Leader is"
-	line "taking care of a"
-
-	para "sick #mon in"
-	line "the Lighthouse."
-
-	para "Humph! Boo-hoo!"
-	line "Just let sick"
-	cont "#mon go!"
-
-	para "A #mon that"
-	line "can't battle is"
-	cont "worthless!"
-
-	para "Why don't you go"
-	line "train inside?"
-
-	para "Who knows. It may"
-	line "make you a bit"
-	cont "less weak!"
+	para "I have a road to"
+	line "walk. So do you."
 	done
 
 OlivineCityStandingYoungsterPokedexText:

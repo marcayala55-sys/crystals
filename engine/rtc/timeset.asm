@@ -229,7 +229,7 @@ PrintTwoDigitNumberRightAlign:
 	jmp PrintNum
 
 Text_WokeUpOak:
-	; Zzz… Hm? Wha…? You woke me up! Will you check the clock for me?
+	; The clock isn't set. Mind checking the time?
 	text_farend _OakTimeWokeUpText
 Text_WhatTimeIsIt:
 	; What time is it?

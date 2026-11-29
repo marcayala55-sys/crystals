@@ -141,6 +141,7 @@ DEF BETA EQU __trainer_class__
 	const CHAZ
 	const TYLER
 	const ARDEN
+	const CLIFFS_KAI
 
 	trainerclass BUG_CATCHER
 	const WADE1
@@ -272,6 +273,7 @@ DEF BETA EQU __trainer_class__
 	const HALL
 	const DALLAS
 	const CARLOS
+	const CLIFFS_OTIS
 
 	trainerclass BIRD_KEEPER
 	const VANCE1
@@ -466,6 +468,7 @@ DEF BETA EQU __trainer_class__
 	const ALICE
 	const DUPLICA
 	const MAVIS
+	const MIA
 
 	trainerclass BEAUTY
 	const VICTORIA
@@ -837,6 +840,7 @@ DEF BETA EQU __trainer_class__
 	const ANDER
 	const TAKEO
 	const RYLAN
+	const REN
 
 	trainerclass BATTLE_GIRL
 	const SUBARU
@@ -1151,6 +1155,10 @@ DEF NUM_TRAINER_CLASSES EQU __trainer_class__ - 1
 	trainerclass METEORITE
 
 	trainerclass SILHOUETTE
+
+	; Pic-only slot (not a battle class). TODO: art bot — replace
+	; gfx/trainers/warden.png (56x56). Intro_PrepTrainerPic indexes this.
+	trainerclass WARDEN
 
 DEF NUM_TRAINER_CLASS_PICS EQU __trainer_class__ - 1
 

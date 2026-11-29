@@ -1135,6 +1135,13 @@ GivePoke::
 
 .added
 	ld [wMonType], a
+	ldh a, [hScriptVar]
+	cp $fe
+	jr nz, .announce_gift
+	xor a
+	ldh [hScriptVar], a
+	ret
+.announce_gift
 	push de
 	call GetPartyPokemonName
 	ld a, [wTempMonForm]

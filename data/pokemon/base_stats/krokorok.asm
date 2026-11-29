@@ -1,0 +1,18 @@
+	bst 351,  60,  82,  45,  45,  45,  74
+	;   bst   hp  atk  def  sat  sdf  spe
+
+	db GROUND, DARK ; type
+	db 90 ; catch rate
+	db 123 ; base exp
+	db NO_ITEM, NO_ITEM ; held items
+	dn GENDER_F50, HATCH_MEDIUM_FAST ; gender ratio, step cycles to hatch
+
+	abilities_for KROKOROK, INTIMIDATE, MOXIE, ANGER_POINT
+	db GROWTH_MEDIUM_SLOW ; growth rate
+	dn EGG_GROUND, EGG_GROUND ; egg groups
+
+	ev_yield 2 Atk
+
+	; tm/hm learnset
+	tmhm CURSE, ROAR, TOXIC, HIDDEN_POWER, PROTECT, IRON_TAIL, BULLDOZE, EARTHQUAKE, RETURN, DIG, ROCK_SMASH, DOUBLE_TEAM, SLUDGE_BOMB, SANDSTORM, SUBSTITUTE, FACADE, REST, ATTRACT, THIEF, ROCK_SLIDE, DARK_PULSE, STONE_EDGE, HONE_CLAWS, STRENGTH, BODY_SLAM, COUNTER, DOUBLE_EDGE, ENDURE, KNOCK_OFF, SLEEP_TALK, SWAGGER
+	; end

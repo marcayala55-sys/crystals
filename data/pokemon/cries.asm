@@ -298,4 +298,13 @@ PokemonCries::
 	mon_cry CRY_FARIGIRAF,      0,   256 ; Farigiraf (needs improvement)
 	mon_cry CRY_CLODSIRE,      16,   256 ; Clodsire (needs improvement)
 	mon_cry CRY_ANNIHILAPE,     0,   256 ; Annihilape (needs improvement)
+	mon_cry CRY_PIDGEY,         0,   256 ; Wingull
+	mon_cry CRY_PIDGEOTTO,      0,   256 ; Pelipper
+	mon_cry CRY_VOLTORB,        0,   256 ; Wattrel
+	mon_cry CRY_RAICHU,         0,   256 ; Kilowattrel
+	mon_cry CRY_KRABBY,         0,   256 ; Crabrawler
+	mon_cry CRY_KRABBY,       -48,   320 ; Crabominable
+	mon_cry CRY_EKANS,          0,   256 ; Sandile
+	mon_cry CRY_EKANS,        -32,   280 ; Krokorok
+	mon_cry CRY_RHYDON,         0,   256 ; Krookodile
 	assert_table_length NUM_SPECIES

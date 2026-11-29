@@ -218,12 +218,17 @@ OlivineMart:
 	db -1
 
 CianwoodMart:
-	db 5 ; # items
+	db 10 ; # items
 	db POTION
 	db SUPER_POTION
 	db HYPER_POTION
 	db FULL_HEAL
 	db REVIVE
+	db POKE_BALL
+	db ANTIDOTE
+	db PARALYZEHEAL
+	db AWAKENING
+	db ESCAPE_ROPE
 	db -1
 
 YellowForestMart:

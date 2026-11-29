@@ -126,27 +126,12 @@ ShuckieOTName:
 	rawchar "Kirk@"
 
 ManiaText_AskLookAfterShuckie:
-	text "I, I'm in shock!"
+	text "Mania: I collect"
+	line "#mon nobody"
+	cont "wants. Like a"
+	cont "SHUCKLE."
 
-	para "A guy about your"
-	line "age with piercing"
-
-	para "eyes and long hair"
-	line "came in."
-
-	para "He scared me into"
-	line "giving him my"
-	cont "prized #mon!"
-
-	para "I still have one"
-	line "left, but what if"
-	cont "he comes back?"
-
-	para "You look strong."
-	line "Could you look"
-
-	para "after my #mon"
-	line "for a while?"
+	para "Care to adopt one?"
 	done
 
 ManiaText_TakeCareOfShuckie:

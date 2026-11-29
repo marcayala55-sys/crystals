@@ -333,6 +333,15 @@ INCLUDE "data/pokemon/base_stats/dudunsparce.asm"
 INCLUDE "data/pokemon/base_stats/farigiraf.asm"
 INCLUDE "data/pokemon/base_stats/clodsire.asm"
 INCLUDE "data/pokemon/base_stats/annihilape.asm"
+INCLUDE "data/pokemon/base_stats/wingull.asm"
+INCLUDE "data/pokemon/base_stats/pelipper.asm"
+INCLUDE "data/pokemon/base_stats/wattrel.asm"
+INCLUDE "data/pokemon/base_stats/kilowattrel.asm"
+INCLUDE "data/pokemon/base_stats/crabrawler.asm"
+INCLUDE "data/pokemon/base_stats/crabominable.asm"
+INCLUDE "data/pokemon/base_stats/sandile.asm"
+INCLUDE "data/pokemon/base_stats/krokorok.asm"
+INCLUDE "data/pokemon/base_stats/krookodile.asm"
 	assert_table_length NUM_SPECIES
 
 INCLUDE "data/pokemon/base_stats/gyarados.asm" ; red

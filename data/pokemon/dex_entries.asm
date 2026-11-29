@@ -2895,6 +2895,96 @@ AnnihilapePokedexEntry::
 	next "ttered by its"
 	next "physical body.@"
 
+SECTION "WingullPokedexEntry", ROMX
+WingullPokedexEntry::
+	db "Seagull@"
+	text "It soars on sea"
+	next "winds. When it"
+	next "spots prey, it"
+	page "dips its beak and"
+	next "snatches a catch"
+	next "from the waves.@"
+
+SECTION "PelipperPokedexEntry", ROMX
+PelipperPokedexEntry::
+	db "Water Bird@"
+	text "It skims the sea"
+	next "and scoops prey"
+	next "into its huge"
+	page "bill. It also"
+	next "carries small"
+	next "#mon inside.@"
+
+SECTION "WattrelPokedexEntry", ROMX
+WattrelPokedexEntry::
+	db "Storm Petrel@"
+	text "It builds a charge"
+	next "by gliding through"
+	next "storm clouds, then"
+	page "zaps prey with a"
+	next "spark from its"
+	next "wing bones.@"
+
+SECTION "KilowattrelPokedexEntry", ROMX
+KilowattrelPokedexEntry::
+	db "Frigatebird@"
+	text "It inflates its"
+	next "throat pouch with"
+	next "electricity and"
+	page "dives at prey"
+	next "in a crackling"
+	next "thunderclap.@"
+
+SECTION "CrabrawlerPokedexEntry", ROMX
+CrabrawlerPokedexEntry::
+	db "Boxing@"
+	text "It punches with"
+	next "its claws to keep"
+	next "them strong. A"
+	page "good punch can"
+	next "split a tree"
+	next "clean in two.@"
+
+SECTION "CrabominablePokedexEntry", ROMX
+CrabominablePokedexEntry::
+	db "Woolly@"
+	text "It left the beach"
+	next "for the snow and"
+	next "grew thick fur."
+	page "Its icy punches"
+	next "hit harder than"
+	next "any avalanche.@"
+
+SECTION "SandilePokedexEntry", ROMX
+SandilePokedexEntry::
+	db "Desert Croc@"
+	text "It hides in sand"
+	next "with only its"
+	next "eyes showing, then"
+	page "bursts out to"
+	next "bite anything"
+	next "that walks past.@"
+
+SECTION "KrokorokPokedexEntry", ROMX
+KrokorokPokedexEntry::
+	db "Desert Croc@"
+	text "The membrane over"
+	next "its eyes keeps"
+	next "sand out. It can"
+	page "see heat, so prey"
+	next "cannot hide in"
+	next "the dark.@"
+
+SECTION "KrookodilePokedexEntry", ROMX
+KrookodilePokedexEntry::
+	db "Intimidate@"
+	text "Its jaws can crush"
+	next "a car. It never"
+	next "lets prey escape"
+	page "once it has locked"
+	next "eyes with them"
+	next "across the sand.@"
+
 SECTION "GyaradosRedPokedexEntry", ROMX
 GyaradosRedPokedexEntry::
 	db "Atrocious@"

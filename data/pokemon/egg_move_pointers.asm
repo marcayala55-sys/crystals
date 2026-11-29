@@ -291,6 +291,15 @@ EggSpeciesMovesPointers::
 	dw GirafarigEggSpeciesMoves         ; Farigiraf
 	dw WooperPaldeanEggSpeciesMoves     ; Clodsire
 	dw MankeyEggSpeciesMoves            ; Annihilape
+	dw WingullEggSpeciesMoves           ; Wingull
+	dw WingullEggSpeciesMoves           ; Pelipper
+	dw WattrelEggSpeciesMoves           ; Wattrel
+	dw WattrelEggSpeciesMoves           ; Kilowattrel
+	dw CrabrawlerEggSpeciesMoves        ; Crabrawler
+	dw CrabrawlerEggSpeciesMoves        ; Crabominable
+	dw SandileEggSpeciesMoves           ; Sandile
+	dw SandileEggSpeciesMoves           ; Krokorok
+	dw SandileEggSpeciesMoves           ; Krookodile
 	assert_table_length NUM_SPECIES
 
 	dw MagikarpEggSpeciesMoves          ; Gyarados (Red Form)

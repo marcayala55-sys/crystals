@@ -1457,6 +1457,51 @@ AnnihilapeMini::     INCBIN "gfx/minis/annihilape.2bpp.lzp"
 AnnihilapeMiniMask:: INCBIN "gfx/minis/annihilape_mask.1bpp.lzp"
 AnnihilapeIcon::     INCBIN "gfx/icons/annihilape.2bpp.lzp"
 
+SECTION "Wingull Mini Icon", ROMX
+WingullMini::     INCBIN "gfx/minis/wingull.2bpp.lzp"
+WingullMiniMask:: INCBIN "gfx/minis/wingull_mask.1bpp.lzp"
+WingullIcon::     INCBIN "gfx/icons/wingull.2bpp.lzp"
+
+SECTION "Pelipper Mini Icon", ROMX
+PelipperMini::     INCBIN "gfx/minis/pelipper.2bpp.lzp"
+PelipperMiniMask:: INCBIN "gfx/minis/pelipper_mask.1bpp.lzp"
+PelipperIcon::     INCBIN "gfx/icons/pelipper.2bpp.lzp"
+
+SECTION "Wattrel Mini Icon", ROMX
+WattrelMini::     INCBIN "gfx/minis/wattrel.2bpp.lzp"
+WattrelMiniMask:: INCBIN "gfx/minis/wattrel_mask.1bpp.lzp"
+WattrelIcon::     INCBIN "gfx/icons/wattrel.2bpp.lzp"
+
+SECTION "Kilowattrel Mini Icon", ROMX
+KilowattrelMini::     INCBIN "gfx/minis/kilowattrel.2bpp.lzp"
+KilowattrelMiniMask:: INCBIN "gfx/minis/kilowattrel_mask.1bpp.lzp"
+KilowattrelIcon::     INCBIN "gfx/icons/kilowattrel.2bpp.lzp"
+
+SECTION "Crabrawler Mini Icon", ROMX
+CrabrawlerMini::     INCBIN "gfx/minis/crabrawler.2bpp.lzp"
+CrabrawlerMiniMask:: INCBIN "gfx/minis/crabrawler_mask.1bpp.lzp"
+CrabrawlerIcon::     INCBIN "gfx/icons/crabrawler.2bpp.lzp"
+
+SECTION "Crabominable Mini Icon", ROMX
+CrabominableMini::     INCBIN "gfx/minis/crabominable.2bpp.lzp"
+CrabominableMiniMask:: INCBIN "gfx/minis/crabominable_mask.1bpp.lzp"
+CrabominableIcon::     INCBIN "gfx/icons/crabominable.2bpp.lzp"
+
+SECTION "Sandile Mini Icon", ROMX
+SandileMini::     INCBIN "gfx/minis/sandile.2bpp.lzp"
+SandileMiniMask:: INCBIN "gfx/minis/sandile_mask.1bpp.lzp"
+SandileIcon::     INCBIN "gfx/icons/sandile.2bpp.lzp"
+
+SECTION "Krokorok Mini Icon", ROMX
+KrokorokMini::     INCBIN "gfx/minis/krokorok.2bpp.lzp"
+KrokorokMiniMask:: INCBIN "gfx/minis/krokorok_mask.1bpp.lzp"
+KrokorokIcon::     INCBIN "gfx/icons/krokorok.2bpp.lzp"
+
+SECTION "Krookodile Mini Icon", ROMX
+KrookodileMini::     INCBIN "gfx/minis/krookodile.2bpp.lzp"
+KrookodileMiniMask:: INCBIN "gfx/minis/krookodile_mask.1bpp.lzp"
+KrookodileIcon::     INCBIN "gfx/icons/krookodile.2bpp.lzp"
+
 SECTION "UnownB Mini Icon", ROMX
 UnownBMini::     INCBIN "gfx/minis/unown_b.2bpp.lzp"
 UnownBMiniMask:: INCBIN "gfx/minis/unown_b_mask.1bpp.lzp"

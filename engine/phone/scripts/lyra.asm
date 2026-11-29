@@ -128,6 +128,9 @@ LyraPhoneScript_JohtoLandmarksTable:
 	dw .WhirlIslands ; no calls
 	dw .Route41
 	dw .CianwoodCity
+	dw .Generic
+	dw .Generic
+	dw .Generic
 	dw .CliffEdgeGate ; no calls
 	dw .Route47
 	dw .CliffCave ; no calls

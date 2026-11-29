@@ -364,9 +364,18 @@ INCLUDE "maps/CianwoodCity.asm"
 INCLUDE "maps/CianwoodGym.asm"
 INCLUDE "maps/CianwoodCityPhotoStudio.asm"
 INCLUDE "maps/CianwoodLugiaSpeechHouse.asm"
-INCLUDE "maps/CianwoodPharmacy.asm"
+INCLUDE "maps/CianwoodChucksHouse.asm"
+INCLUDE "maps/CianwoodCliffs.asm"
+INCLUDE "maps/SafariCave.asm"
+INCLUDE "maps/JohtoSafariMeadow.asm"
+INCLUDE "maps/JohtoSafariLodge.asm"
 INCLUDE "maps/ManiasHouse.asm"
 INCLUDE "maps/MoveManiacsHouse.asm"
+
+SECTION "Cianwood Players House Scripts", ROMX
+
+INCLUDE "maps/CianwoodPlayersHouse1F.asm"
+INCLUDE "maps/CianwoodPlayersHouse2F.asm"
 
 
 SECTION "Yellow Forest Scripts", ROMX

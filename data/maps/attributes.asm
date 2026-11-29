@@ -852,10 +852,16 @@ ENDM
 	map_attributes ManiasHouse, MANIAS_HOUSE, $0
 	map_attributes CianwoodGym, CIANWOOD_GYM, $0
 	map_attributes CianwoodPokeCenter1F, CIANWOOD_POKECENTER_1F, $0
-	map_attributes CianwoodPharmacy, CIANWOOD_PHARMACY, $0
+	map_attributes CianwoodChucksHouse, CIANWOOD_CHUCKS_HOUSE, $0
 	map_attributes CianwoodCityPhotoStudio, CIANWOOD_CITY_PHOTO_STUDIO, $0
 	map_attributes CianwoodLugiaSpeechHouse, CIANWOOD_LUGIA_SPEECH_HOUSE, $0
 	map_attributes MoveManiacsHouse, MOVE_MANIACS_HOUSE, $0
+	map_attributes CianwoodPlayersHouse1F, CIANWOOD_PLAYERS_HOUSE_1F, $0
+	map_attributes CianwoodPlayersHouse2F, CIANWOOD_PLAYERS_HOUSE_2F, $0
+	map_attributes CianwoodCliffs, CIANWOOD_CLIFFS, $0
+	map_attributes SafariCave, SAFARI_CAVE, $0
+	map_attributes JohtoSafariMeadow, JOHTO_SAFARI_MEADOW, $0
+	map_attributes JohtoSafariLodge, JOHTO_SAFARI_LODGE, $0
 	map_attributes BattleTower1F, BATTLE_TOWER_1F, $0
 	map_attributes BattleTower2F, BATTLE_TOWER_2F, $0
 	map_attributes BattleTowerBattleRoom, BATTLE_TOWER_BATTLE_ROOM, $0
@@ -863,7 +869,9 @@ ENDM
 	map_attributes BattleTowerHallway, BATTLE_TOWER_HALLWAY, $0
 	map_attributes Route40BattleTowerGate, ROUTE_40_BATTLE_TOWER_GATE, $0
 	map_attributes BattleTowerOutside, BATTLE_TOWER_OUTSIDE, $0
-	map_attributes CliffEdgeGate, CLIFF_EDGE_GATE, $9
+	; $00 is the solid black void metatile. $09 is cave floor, which
+	; repeats as noisy ground past the south cliff edge.
+	map_attributes CliffEdgeGate, CLIFF_EDGE_GATE, $0
 	map_attributes CliffCave, CLIFF_CAVE, $9
 	map_attributes ViridianGym, VIRIDIAN_GYM, $0
 	map_attributes ViridianNicknameSpeechHouse, VIRIDIAN_NICKNAME_SPEECH_HOUSE, $0

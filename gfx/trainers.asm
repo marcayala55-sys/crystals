@@ -463,3 +463,8 @@ MeteoritePic: INCBIN "gfx/trainers/meteorite.2bpp.lzp"
 
 SECTION "SilhouettePic", ROMX
 SilhouettePic: INCBIN "gfx/trainers/silhouette.2bpp.lzp"
+
+; TODO: art bot — replace gfx/trainers/warden.png with a 56x56 Warden pic.
+; The file is a copied Gentleman placeholder so this slot already builds.
+SECTION "WardenPic", ROMX
+WardenPic: INCBIN "gfx/trainers/warden.2bpp.lzp"

@@ -291,4 +291,13 @@ NewPokedexOrder:
 	dp MEWTWO
 	dp MEW
 	dp CELEBI
+	dp WINGULL
+	dp PELIPPER
+	dp WATTREL
+	dp KILOWATTREL
+	dp CRABRAWLER
+	dp CRABOMINABLE
+	dp SANDILE
+	dp KROKOROK
+	dp KROOKODILE
 	assert_table_length NUM_POKEMON

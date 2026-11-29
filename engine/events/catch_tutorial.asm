@@ -4,8 +4,18 @@ CatchTutorial::
 	ld de, wBackupName
 	ld bc, NAME_LENGTH
 	rst CopyBytes
-; Copy Dude's name to your name
+; The Johto Safari lesson is the Warden. Route 29 stays Lyra.
+	ld a, [wMapGroup]
+	cp GROUP_JOHTO_SAFARI_MEADOW
+	jr nz, .lyra_name
+	ld a, [wMapNumber]
+	cp MAP_JOHTO_SAFARI_MEADOW
+	jr nz, .lyra_name
+	ld hl, .Warden
+	jr .copy_name
+.lyra_name
 	ld hl, .Dude
+.copy_name
 	ld de, wPlayerName
 	ld bc, NAME_LENGTH
 	rst CopyBytes
@@ -47,6 +57,8 @@ CatchTutorial::
 
 .Dude:
 	db "Lyra@"
+.Warden:
+	db "Warden@"
 .DudeItems:
 	db 2, REPEL, 1, GOLD_LEAF, 1, -1
 .DudeMedicine:

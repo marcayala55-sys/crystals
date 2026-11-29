@@ -83,7 +83,7 @@ _NewGame_FinishSetup:
 	call NewGame_ClearTileMapEtc
 	call WarnVBA
 	farcall SetInitialOptions
-	call ProfElmSpeech
+	call WardenSpeech
 	call InitializeWorld
 	ld a, 1
 	ld [wPrevLandmark], a
@@ -171,8 +171,8 @@ ResetWRAM:
 	xor a
 	ld [wPartyCount], a
 	ld [wMonStatusFlags], a
-	inc a ; PLAYER_FEMALE
-	ld [wPlayerGender], a
+	; First photo (leftmost) is the default cursor.
+	ld [wPlayerGender], a ; PLAYER_MALE
 
 	ld hl, wNumItems
 	call _ResetWRAM_InitList
@@ -599,7 +599,7 @@ Continue_DisplayGameTime:
 	lb bc, PRINTNUM_LEADINGZEROS | 1, 2
 	jmp PrintNum
 
-ProfElmSpeech:
+WardenSpeech:
 	farcall InitClock
 	ld c, 31
 	call FadeToBlack
@@ -613,7 +613,8 @@ ProfElmSpeech:
 
 	xor a
 	ld [wCurPartySpecies], a
-	ld a, PROF_ELM
+	; TODO: art bot — WARDEN is a pic-only class using gfx/trainers/warden.png.
+	ld a, WARDEN
 	ld [wTrainerClass], a
 	call Intro_PrepTrainerPic
 
@@ -629,10 +630,10 @@ if !DEF(DEBUG)
 	call FadeToWhite
 	call ClearTileMap
 
-	ld a, LOW(GLACEON)
+	ld a, LOW(TAUROS)
 	ld [wCurSpecies], a
 	ld [wCurPartySpecies], a
-	ld a, HIGH(GLACEON) << MON_EXTSPECIES_F
+	ld a, HIGH(TAUROS) << MON_EXTSPECIES_F
 	ld [wCurForm], a
 	ld [wTempMonForm], a
 	call GetBaseData
@@ -660,7 +661,7 @@ if !DEF(DEBUG)
 
 	xor a
 	ld [wCurPartySpecies], a
-	ld a, PROF_ELM
+	ld a, WARDEN
 	ld [wTrainerClass], a
 	call Intro_PrepTrainerPic
 
@@ -701,7 +702,7 @@ ElmText1:
 ElmText2:
 	text_far _ElmText2
 	text_asm
-	lp bc, GLACEON
+	lp bc, TAUROS
 	call PlayMonCry
 	ld hl, ElmText3
 	ret

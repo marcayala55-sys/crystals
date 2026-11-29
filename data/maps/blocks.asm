@@ -774,9 +774,33 @@ SECTION "CianwoodCity_BlockData", ROMX
 CianwoodCity_BlockData:
 	INCBIN "maps/CianwoodCity.ablk.lzp"
 
-SECTION "CianwoodPharmacy_BlockData", ROMX
-CianwoodPharmacy_BlockData:
+SECTION "CianwoodChucksHouse_BlockData", ROMX
+CianwoodChucksHouse_BlockData:
 	INCBIN "maps/CianwoodPharmacy.ablk.lzp"
+
+SECTION "CianwoodCliffs_BlockData", ROMX
+CianwoodCliffs_BlockData:
+	INCBIN "maps/CianwoodCliffs.ablk.lzp"
+
+SECTION "SafariCave_BlockData", ROMX
+SafariCave_BlockData:
+	INCBIN "maps/SafariCave.ablk.lzp"
+
+SECTION "JohtoSafariMeadow_BlockData", ROMX
+JohtoSafariMeadow_BlockData:
+	INCBIN "maps/JohtoSafariMeadow.ablk.lzp"
+
+SECTION "JohtoSafariLodge_BlockData", ROMX
+JohtoSafariLodge_BlockData:
+	INCBIN "maps/JohtoSafariLodge.ablk.lzp"
+
+SECTION "CianwoodPlayersHouse1F_BlockData", ROMX
+CianwoodPlayersHouse1F_BlockData:
+	INCBIN "maps/CianwoodPlayersHouse1F.ablk.lzp"
+
+SECTION "CianwoodPlayersHouse2F_BlockData", ROMX
+CianwoodPlayersHouse2F_BlockData:
+	INCBIN "maps/CianwoodPlayersHouse2F.ablk.lzp"
 
 SECTION "YellowForest_BlockData", ROMX
 YellowForest_BlockData:

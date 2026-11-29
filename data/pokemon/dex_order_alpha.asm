@@ -38,6 +38,8 @@ AlphabeticalPokedexOrder:
 	dp CLODSIRE
 	dp CLOYSTER
 	dp CORSOLA
+	dp CRABOMINABLE
+	dp CRABRAWLER
 	dp CROBAT
 	dp CROCONAW
 	dp CUBONE
@@ -117,11 +119,14 @@ AlphabeticalPokedexOrder:
 	dp KADABRA
 	dp KAKUNA
 	dp KANGASKHAN
+	dp KILOWATTREL
 	dp KINGDRA
 	dp KINGLER
 	dp KLEAVOR
 	dp KOFFING
 	dp KRABBY
+	dp KROKOROK
+	dp KROOKODILE
 	dp LANTURN
 	dp LAPRAS
 	dp LARVITAR
@@ -181,6 +186,7 @@ AlphabeticalPokedexOrder:
 	dp OVERQWIL
 	dp PARAS
 	dp PARASECT
+	dp PELIPPER
 	dp PERRSERKER
 	dp PERSIAN
 	dp PHANPY
@@ -215,6 +221,7 @@ AlphabeticalPokedexOrder:
 	dp RHYDON
 	dp RHYHORN
 	dp RHYPERIOR
+	dp SANDILE
 	dp SANDSHREW
 	dp SANDSLASH
 	dp SCIZOR
@@ -277,11 +284,13 @@ AlphabeticalPokedexOrder:
 	dp VOLTORB
 	dp VULPIX
 	dp WARTORTLE
+	dp WATTREL
 	dp WEAVILE
 	dp WEEDLE
 	dp WEEPINBELL
 	dp WEEZING
 	dp WIGGLYTUFF
+	dp WINGULL
 	dp WOBBUFFET
 	dp WOOPER
 	dp WYNAUT

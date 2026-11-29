@@ -1,0 +1,5 @@
+; TODO: art bot — drop in a real 56x56 gfx/trainers/warden.png
+; (and recolor these two middle palette colors). This is a copy of
+; gentleman.pal so the intro has a pic until that art lands.
+	RGB 25, 16, 12
+	RGB 09, 09, 15

@@ -2361,6 +2361,11 @@ YoungsterGroup:
 	tr_mon 55, RAPIDASH
 	end_trainer
 
+	def_trainer CLIFFS_KAI, "Kai"
+	tr_mon 4, RATTATA
+	tr_mon 4, SENTRET
+	end_trainer
+
 SECTION "BugCatcherGroup", ROMX
 BugCatcherGroup:
 
@@ -3078,6 +3083,10 @@ FisherGroup:
 	tr_mon LEVEL_FROM_BADGES + 0, GOLDEEN
 	tr_mon LEVEL_FROM_BADGES + 1, SEAKING
 	tr_mon LEVEL_FROM_BADGES + 3, QWILFISH, HISUIAN_FORM
+	end_trainer
+
+	def_trainer CLIFFS_OTIS, "Otis"
+	tr_mon 5, KRABBY
 	end_trainer
 
 
@@ -4258,6 +4267,11 @@ endc
 	tr_mon 55, TOGEKISS
 	tr_mon 53, JOLTEON
 	tr_mon 52, AMPHAROS
+	end_trainer
+
+	def_trainer MIA, "Mia"
+	tr_mon 4, AZURILL
+	tr_mon 4, PIDGEY
 	end_trainer
 
 
@@ -6111,6 +6125,11 @@ BlackbeltGroup:
 	tr_mon 54, MAGMORTAR
 	tr_mon 52, ARCANINE
 	tr_mon 53, HOUNDOOM
+	end_trainer
+
+	def_trainer REN, "Ren"
+	tr_mon 4, MANKEY
+	tr_mon 4, MACHOP
 	end_trainer
 
 

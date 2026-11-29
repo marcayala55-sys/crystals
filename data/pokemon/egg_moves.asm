@@ -1232,5 +1232,42 @@ MunchlaxEggSpeciesMoves:
 	db GUNK_SHOT
 	db $ff
 
+WingullEggSpeciesMoves:
+	dp WINGULL, PLAIN_FORM
+	db AGILITY
+	db GUST
+	db AQUA_TAIL
+	db AIR_SLASH
+	db PURSUIT
+	db ROOST
+	db $ff
+
+WattrelEggSpeciesMoves:
+	dp WATTREL, PLAIN_FORM
+	db THUNDER_WAVE
+	db ROOST
+	db WILD_CHARGE
+	db BRAVE_BIRD
+	db AGILITY
+	db $ff
+
+CrabrawlerEggSpeciesMoves:
+	dp CRABRAWLER, PLAIN_FORM
+	db ICE_PUNCH
+	db REVERSAL
+	db CRABHAMMER
+	db AMNESIA
+	db COUNTER
+	db $ff
+
+SandileEggSpeciesMoves:
+	dp SANDILE, PLAIN_FORM
+	db THRASH
+	db COUNTER
+	db DOUBLE_EDGE
+	db PURSUIT
+	db MEAN_LOOK
+	db $ff
+
 NoEggSpeciesMoves:
 	db $ff

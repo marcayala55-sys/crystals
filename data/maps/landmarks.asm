@@ -52,6 +52,9 @@ Landmarks:
 	landmark  28,  92, WhirlIslandsName
 	landmark  28, 100, Route41Name
 	landmark  20, 100, CianwoodCityName
+	landmark  16,  92, JohtoSafariZoneName
+	landmark  16,  96, SafariCaveName
+	landmark  20,  92, CianwoodCliffsName
 	landmark  18,  98, CliffEdgeGateName
 	landmark  12, 100, Route47Name
 	landmark  12,  96, CliffCaveName
@@ -162,6 +165,9 @@ GoldenrodCityName:     rawchar "Goldenrod¯City@"
 EcruteakCityName:      rawchar "Ecruteak¯City@"
 OlivineCityName:       rawchar "Olivine¯City@"
 CianwoodCityName:      rawchar "Cianwood¯City@"
+JohtoSafariZoneName:   rawchar "Safari¯Zone@"
+SafariCaveName:        rawchar "Safari¯Cave@"
+CianwoodCliffsName:    rawchar "Cianwood¯Cliffs@"
 MahoganyTownName:      rawchar "Mahogany¯Town@"
 BlackthornCityName:    rawchar "Blackthorn¯City@"
 LakeOfRageName:        rawchar "Lake of¯Rage@"

@@ -2472,5 +2472,38 @@
 	const EVENT_BEAT_BURGLAR_PIERCE
 	const EVENT_BEAT_COUPLE_ERIK_AND_SARA
 
-	const_next $8ff
-DEF NUM_EVENTS EQU const_value ; 2303
+	; Cianwood opening. EVENT_GOT_SAFARI_STARTER stays unset until the
+	; Safari Zone hands out a partner. EVENT_CIANWOOD_CITY_WARDEN hides
+	; the overworld Warden (set = hidden).
+	const EVENT_GOT_SAFARI_STARTER
+	const EVENT_WARDEN_ESCORT_DONE
+	const EVENT_CIANWOOD_CITY_WARDEN
+	; Set = the greeting Warden inside Cliff Edge Gate has already spoken.
+	const EVENT_CLIFF_EDGE_GATE_WARDEN
+	; Set = hide the Yellow Forest rocket grunt. Cleared once the player
+	; has a starter and the forest plot still wants him there.
+	const EVENT_CLIFF_EDGE_GATE_ROCKET
+
+	; Chapter 1. Set = hidden, except where noted.
+	const EVENT_CHUCK_DIED
+	const EVENT_CIANWOOD_AFTER_CHUCK
+	const EVENT_CIANWOOD_JASMINE_PRESENT
+	const EVENT_CIANWOOD_BICYCLE_BALL
+	const EVENT_CIANWOOD_MOM_GIFT
+	const EVENT_CIANWOOD_GRANNY_BERRIES
+	const EVENT_CIANWOOD_CLIFFS_POTION
+	const EVENT_CIANWOOD_CLIFFS_POKE_BALLS
+	const EVENT_CIANWOOD_CLIFFS_HIDDEN_STARDUST
+	const EVENT_BEAT_YOUNGSTER_KAI
+	const EVENT_BEAT_LASS_MIA
+	const EVENT_BEAT_BLACKBELT_T_REN
+	const EVENT_BEAT_FISHER_OTIS
+	const EVENT_CIANWOOD_SKIFF_OPEN
+	; Set = the Route 47 keeper has stepped aside (2 badges).
+	const EVENT_ROUTE_47_OPEN
+	const EVENT_SAFARI_CAVE_WARDEN
+	const EVENT_CIANWOOD_KORRINA
+
+	; 64 new flag slots (8 bytes). Upstream save checksums are updated to match.
+	const_next $93f
+DEF NUM_EVENTS EQU const_value ; 2367

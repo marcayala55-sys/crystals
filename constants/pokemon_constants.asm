@@ -314,7 +314,16 @@
 	const FARIGIRAF  ; 121
 	const CLODSIRE   ; 122
 	const ANNIHILAPE ; 123
-DEF NUM_SPECIES EQU const_value - 1 ; 123
+	const WINGULL    ; 124
+	const PELIPPER   ; 125
+	const WATTREL    ; 126
+	const KILOWATTREL ; 127
+	const CRABRAWLER ; 128
+	const CRABOMINABLE ; 129
+	const SANDILE    ; 12a
+	const KROKOROK   ; 12b
+	const KROOKODILE ; 12c
+DEF NUM_SPECIES EQU const_value - 1 ; 12c
 DEF NUM_POKEMON EQU NUM_SPECIES - (2 * HIGH(NUM_SPECIES)) ; 121
 
 DEF CANCEL EQU -1

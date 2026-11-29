@@ -68,15 +68,16 @@ CianwoodPhotoStudioFishingGuruScript:
 	done
 
 PhotoStudioGreetingText:
-	text "I am Cameron"
-	line "the Photographer."
+	text "Fishing Guru: I've"
+	line "photographed the"
+	cont "SEA for 40 years."
 
-	para "You have magnifi-"
-	line "cent #mon with"
-	cont "you."
+	para "CHUCK's photo is"
+	line "on the wall. He"
+	cont "never smiled once."
 
-	para "How about a photo"
-	line "for a souvenir?"
+	para "Shall I take your"
+	line "picture?"
 	done
 
 PhotoStudioWhichMonText:

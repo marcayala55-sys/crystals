@@ -990,9 +990,6 @@ wBugContestSecsRemaining:: db
 
 wMapStatusEnd::
 
-	ds 2 ; unused
-
-
 SECTION "Game Data", WRAMX
 
 wGameData::
@@ -1259,7 +1256,13 @@ wRuinsOfAlphOutsideSceneID:: db
 wRuinsOfAlphResearchCenterSceneID:: db
 wSeagallopFerryGatesSceneID:: db
 wCableCarGatesSceneID:: db
-	ds 1 ; unused
+wCianwoodPlayersHouse1FSceneID:: db
+wCliffEdgeGateSceneID:: db
+wSafariCaveSceneID:: db
+wJohtoSafariMeadowSceneID:: db
+wJohtoSafariLodgeSceneID:: db
+wCianwoodChucksHouseSceneID:: db
+wCianwoodPokeCenter1FSceneID:: db
 wShamoutiHotelRestaurantSceneID:: db
 wSproutTower3FSceneID:: db
 wTeamRocketBaseB2FSceneID:: db
@@ -1339,7 +1342,7 @@ wObjectGlowTypes:: ds NUM_OBJECT_STRUCTS ; OBJ_GLOW_* for each object struct
 wObjectPrevGlowTypes:: ds NUM_OBJECT_STRUCTS ; bit 7 set while fading from this OBJ_GLOW_*
 wObjectGlowFadeActive:: db
 
-	ds 2 ; unused
+	ds 1 ; unused
 
 wCandyAmounts::
 	table_width 1

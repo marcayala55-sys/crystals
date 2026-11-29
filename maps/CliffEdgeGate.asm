@@ -1,10 +1,15 @@
 CliffEdgeGate_MapScriptHeader:
 	def_scene_scripts
+	scene_script CliffEdgeGateWardenScene
+	scene_const SCENE_CLIFFEDGEGATE_WARDEN
+	scene_script CliffEdgeGateNoopScene
+	scene_const SCENE_CLIFFEDGEGATE_NOOP
 
 	def_callbacks
+	callback MAPCALLBACK_OBJECTS, CliffEdgeGateRocketCallback
 
 	def_warp_events
-	warp_event 17, 19, CIANWOOD_CITY, 8
+	warp_event 17, 19, SAFARI_CAVE, 2
 	warp_event  3, 19, ROUTE_47, 1
 
 	def_coord_events
@@ -15,7 +20,61 @@ CliffEdgeGate_MapScriptHeader:
 	def_object_events
 	object_event 11, 16, SPRITE_RECEPTIONIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, CliffEdgeGateReceptionistText, EVENT_YELLOW_FOREST_ROCKET_TAKEOVER
 	object_event  3,  4, SPRITE_SCIENTIST, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, ProfOaksAide3Script, EVENT_YELLOW_FOREST_ROCKET_TAKEOVER
-	object_event 17, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGruntM12, EVENT_CLEARED_YELLOW_FOREST
+	; TODO: show this grunt again when the Yellow Forest rocket plot starts.
+	; Hidden until EVENT_GOT_SAFARI_STARTER, then hidden once the forest is cleared.
+	object_event 17, 16, SPRITE_ROCKET, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, 0, OBJECTTYPE_GENERICTRAINER, 3, GenericTrainerGruntM12, EVENT_CLIFF_EDGE_GATE_ROCKET
+	object_event  3, 19, SPRITE_SAFARI_OFFICER, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_SCRIPT, 0, CliffEdgeGateKeeperScript, EVENT_ROUTE_47_OPEN
+
+	object_const_def
+	const CLIFFEDGEGATE_RECEPTIONIST
+	const CLIFFEDGEGATE_SCIENTIST
+	const CLIFFEDGEGATE_ROCKET
+	const CLIFFEDGEGATE_KEEPER
+
+CliffEdgeGateRocketCallback:
+	checkevent EVENT_GOT_SAFARI_STARTER
+	iffalsefwd .Hide
+	checkevent EVENT_CLEARED_YELLOW_FOREST
+	iftruefwd .Hide
+	appear CLIFFEDGEGATE_ROCKET
+	endcallback
+
+.Hide:
+	disappear CLIFFEDGEGATE_ROCKET
+	endcallback
+
+CliffEdgeGateWardenScene:
+CliffEdgeGateNoopScene:
+	end
+
+; 2-badge block stays on the Route 47 warp (Paul's call).
+CliffEdgeGateKeeperScript:
+	faceplayer
+	readvar VAR_BADGES
+	ifless 2, .Blocked
+	showtext SafariCaveKeeperOpenText
+	setevent EVENT_ROUTE_47_OPEN
+	disappear CLIFFEDGEGATE_KEEPER
+	end
+.Blocked:
+	jumptext SafariCaveKeeperText
+
+SafariCaveKeeperText:
+	text "Sorry! Route 47's"
+	line "cliffs are closed"
+	cont "to trainers with"
+	cont "under 2 BADGES."
+
+	para "Chuck's old rule."
+	line "Come back with"
+	cont "more experience."
+	done
+
+SafariCaveKeeperOpenText:
+	text "You've earned the"
+	line "badges. Go on, the"
+	cont "cliffs are yours."
+	done
 
 ProfOaksAide3Script:
 	faceplayer

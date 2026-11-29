@@ -52,40 +52,25 @@ CianwoodHouseBlackBeltText2:
 	done
 
 CianwoodLugiaSpeechHouseTeacherText:
-	text "You came from"
-	line "Olivine?"
+	text "Teacher: A silver"
+	line "wing was seen over"
+	cont "the sea fifteen"
+	cont "years ago."
 
-	para "Do you remember"
-	line "the four islands"
-	cont "along the way?"
-
-	para "I heard that a"
-	line "mythical sea crea-"
-	cont "ture is hiding in"
-	cont "them."
+	para "The ZONE records"
+	line "every sighting."
 	done
 
 CianwoodLugiaSpeechHouseLassText:
-	text "I heard that you"
-	line "can only see it if"
-
-	para "you have a Silver"
-	line "Wing."
-
-	para "It must have the"
-	line "same scent as the"
-	cont "creature."
+	text "Girl: I drew LUGIA"
+	line "from memory."
+	cont "Look, it has"
+	cont "eight wings!"
 	done
 
 CianwoodLugiaSpeechHouseTwinText:
-	text "I've heard that"
-	line "the whirlpools"
-
-	para "around the islands"
-	line "are caused by the"
-	cont "sea creature."
-
-	para "You might need a"
-	line "special move to"
-	cont "get past them."
+	text "Twin: Grandpa"
+	line "says CHUCK once"
+	cont "punched a wave."
+	cont "Hard."
 	done

@@ -5936,6 +5936,142 @@ endc
 	learnset 48, GUNK_SHOT ; Stomping Tantrum → HGSS tutor move
 	learnset 53, OUTRAGE
 
+	evos_attacks Wingull
+	evo_data EVOLVE_LEVEL, 25, PELIPPER
+	learnset 1, GROWL
+	learnset 1, WATER_GUN
+	learnset 5, SUPERSONIC
+	learnset 10, WING_ATTACK
+	learnset 15, QUICK_ATTACK
+	learnset 20, WATER_PULSE
+	learnset 25, AERIAL_ACE
+	learnset 30, PURSUIT
+	learnset 35, ROOST
+	learnset 40, AIR_SLASH
+	learnset 45, AGILITY
+	learnset 50, HURRICANE
+
+	evos_attacks Pelipper
+	learnset 1, PROTECT
+	learnset 1, GROWL
+	learnset 1, WATER_GUN
+	learnset 1, WING_ATTACK
+	learnset 15, WATER_PULSE
+	learnset 25, AERIAL_ACE
+	learnset 30, ROOST
+	learnset 35, AIR_SLASH
+	learnset 40, SCALD
+	learnset 45, HURRICANE
+	learnset 50, HYDRO_PUMP
+	learnset 55, BRAVE_BIRD
+
+	evos_attacks Wattrel
+	evo_data EVOLVE_LEVEL, 25, KILOWATTREL
+	learnset 1, PECK
+	learnset 1, GROWL
+	learnset 5, THUNDERSHOCK
+	learnset 10, QUICK_ATTACK
+	learnset 15, SPARK
+	learnset 20, WING_ATTACK
+	learnset 25, AERIAL_ACE
+	learnset 30, AGILITY
+	learnset 35, THUNDERBOLT
+	learnset 40, ROOST
+	learnset 45, WILD_CHARGE
+	learnset 50, AIR_SLASH
+	learnset 55, THUNDER
+
+	evos_attacks Kilowattrel
+	learnset 1, VOLT_SWITCH
+	learnset 1, PECK
+	learnset 1, THUNDERSHOCK
+	learnset 1, SPARK
+	learnset 15, AERIAL_ACE
+	learnset 25, AGILITY
+	learnset 30, ROOST
+	learnset 35, THUNDERBOLT
+	learnset 40, WILD_CHARGE
+	learnset 45, AIR_SLASH
+	learnset 50, HURRICANE
+	learnset 55, THUNDER
+	learnset 60, BRAVE_BIRD
+
+	evos_attacks Crabrawler
+	evo_data EVOLVE_LEVEL, 30, CRABOMINABLE
+	learnset 1, LEER
+	learnset 1, KARATE_CHOP
+	learnset 5, BUBBLE_BEAM
+	learnset 9, ROCK_SMASH
+	learnset 13, PURSUIT
+	learnset 17, SEISMIC_TOSS
+	learnset 21, DIZZY_PUNCH
+	learnset 25, ENDURE
+	learnset 29, CRABHAMMER
+	learnset 33, BULK_UP
+	learnset 37, DRAIN_PUNCH
+	learnset 41, CLOSE_COMBAT
+
+	evos_attacks Crabominable
+	learnset 1, ICE_PUNCH
+	learnset 1, LEER
+	learnset 1, KARATE_CHOP
+	learnset 1, BUBBLE_BEAM
+	learnset 17, SEISMIC_TOSS
+	learnset 21, DIZZY_PUNCH
+	learnset 25, CRABHAMMER
+	learnset 30, AVALANCHE
+	learnset 33, BULK_UP
+	learnset 37, DRAIN_PUNCH
+	learnset 41, CLOSE_COMBAT
+	learnset 45, DYNAMICPUNCH
+	learnset 50, BLIZZARD
+
+	evos_attacks Sandile
+	evo_data EVOLVE_LEVEL, 29, KROKOROK
+	learnset 1, LEER
+	learnset 1, RAGE
+	learnset 5, MUD_SLAP
+	learnset 9, BITE
+	learnset 13, SANDSTORM
+	learnset 17, DIG
+	learnset 21, HONE_CLAWS
+	learnset 25, CRUNCH
+	learnset 29, SCARY_FACE
+	learnset 33, BULLDOZE
+	learnset 37, THRASH
+	learnset 41, EARTHQUAKE
+	learnset 45, DARK_PULSE
+
+	evos_attacks Krokorok
+	evo_data EVOLVE_LEVEL, 40, KROOKODILE
+	learnset 1, SCARY_FACE
+	learnset 1, LEER
+	learnset 1, BITE
+	learnset 1, MUD_SLAP
+	learnset 17, DIG
+	learnset 21, HONE_CLAWS
+	learnset 25, CRUNCH
+	learnset 29, SWAGGER
+	learnset 33, BULLDOZE
+	learnset 37, THRASH
+	learnset 41, EARTHQUAKE
+	learnset 45, DARK_PULSE
+
+	evos_attacks Krookodile
+	learnset 1, NIGHT_SLASH
+	learnset 1, LEER
+	learnset 1, BITE
+	learnset 1, CRUNCH
+	learnset 1, DIG
+	learnset 25, SWAGGER
+	learnset 29, SCARY_FACE
+	learnset 33, BULLDOZE
+	learnset 40, EARTHQUAKE
+	learnset 44, THRASH
+	learnset 48, DARK_PULSE
+	learnset 52, STONE_EDGE
+	learnset 56, OUTRAGE
+
 	; Also terminates previous mon's learnset
 	EggEvosAttacks:
 	db -1 ; no more evolutions
